@@ -1,1 +1,3 @@
 Welcome to the HypeCookBook wiki! Work in progress…
+
+[[Terminal commands]]
