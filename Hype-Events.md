@@ -1,5 +1,5 @@
 
-Hype events are events fired by the [[Hype Runtime]] at various events. In the IDE they can be used in the document panel, on the action panel and as timeline events. This document looks at the usage of these events in the context of JavaScript. The events can be leveraged in the IDE using a [[Hype Function|Hype Function]]. Each such function has a fixed function signature consisting of the following parameters `hypeDocument`, `element` and `event`.  The Hype Event callbacks use the same function signature as [[Hype Functions]].
+Hype events are events fired by the [[Hype Runtime]] at various events. In the IDE they can be used in the document panel, on the action panel and as timeline events. This document looks at the usage of these events in the context of JavaScript. The events can be leveraged in the IDE using a [[Hype Function|Hype Functions]]. Each such function has a fixed function signature consisting of the following parameters `hypeDocument`, `element` and `event`.  The Hype Event callbacks use the same function signature as [[Hype Functions]].
 
 HypeDocumentLoad
 --
