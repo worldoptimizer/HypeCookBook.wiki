@@ -20,7 +20,7 @@ Fires when a scene is loaded.
 * `event.type` is a string containing `HypeSceneLoad`
 
 Return options
-* `return` the value `false` switch scenes **without** firing scene load actions defined in the IDE and [[Timeline Actions]] at time index 00:00,00
+* `return` the value `false` switch scenes **without** firing scene load actions and [[Timeline Actions]] at time index 00:00,00
 * Don't return anything to leave as is (in case your only observing)
 
 HypeResourceLoad
@@ -53,7 +53,7 @@ Fires when a Hype Scene is unloaded (when transitioning to another scene)
 * `event.type` is a string containing `HypeSceneUnload`
 
 Return options
-* `return` the value `false` to switch scenes **without** firing scene unload actions defined in the IDE
+* `return` the value `false` to switch scenes **without** firing scene unload actions
 * Don't return anything to leave as is (in case your only observing)
 
 HypeSymbolLoad
@@ -79,7 +79,7 @@ HypeTriggerCustomBehavior
 Fires when a Hype Scene is unloaded (when transitioning to another scene)
 * `element` is `null`
 * `event.type` is a string containing `HypeTriggerCustomBehavior`
-* `event.customBehaviorName` is a string containing the name defined in the Hype IDE
+* `event.customBehaviorName` is a string containing the name of the custom behavior
 
 Return options
 * No options available
