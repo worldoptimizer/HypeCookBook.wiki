@@ -6,9 +6,10 @@ You can change the default option when new images are inserted to the document b
 **Enable**  
 `defaults write com.tumult.Hype4 newResourcesAreSetToAutoResize -bool YES`
 
-
 **Disable**  
 `defaults write com.tumult.Hype4 newResourcesAreSetToAutoResize -bool NO`
+
+<sup>source: https://forums.tumult.com/t/png-files-fail-to-show-in-preview-safari/15708/5</sup>
 
 ### Autosave documents
 This terminal option sets the auto save feature in Hype. There is also no guarantee that this option will always work with new OS or app updates.
@@ -16,9 +17,9 @@ This terminal option sets the auto save feature in Hype. There is also no guaran
 **Enable**  
 `defaults write com.tumult.Hype4 ApplePersistence -bool YES`
 
-
 **Disable**  
 `defaults write com.tumult.Hype4 ApplePersistence -bool NO`
 
+<sup>source: https://forums.tumult.com/t/disable-auto-save/15783/2</sup>
 
 
