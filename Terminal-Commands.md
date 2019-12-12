@@ -11,7 +11,7 @@ You can change the default option when new images are inserted to the document b
 
 <sup>source: https://forums.tumult.com/t/png-files-fail-to-show-in-preview-safari/15708/5</sup>
 
-### Autosave documents
+### Autosave (Apple persistent) documents
 This terminal option sets the auto save feature in Hype. There is also no guarantee that this option will always work with new OS or app updates.
 
 **Enable**  
