@@ -18,12 +18,21 @@ HypeSceneLoad
 Fires when a scene is loaded.
 * `element` is the [[Hype Scene]] element
 * `event.type` is a string containing `HypeSceneLoad`
+Return options
+* `return` the value `false` switch scenes **without** firing scene load actions defined in the IDE and [[Timeline Actions]] at time index 00:00,00
+* `return` the value `true` or nothing at all proceeds as usual
 
 HypeResourceLoad
 --
 Fires each time Hype resolves a URL name when preparing resources for display or while preloading resources. 
-* `element` is the [[Hype Scene]] element
-* `event.type` is a string containing `HypeScenPrepareForDisplay`
+* `element` is the `undefined`
+* `event.type` is a string containing `HypeResourceLoad`
+* `event.url` is a string containing the URL to the file
+
+Return options
+* `return` a string containing a different or modified resource URL
+* `return` a string containing the resource as Base64-encoding (works only on images/SVG)
+* Don't return anything to leave as is (in case your only observing)
 
 
 
@@ -36,21 +45,17 @@ Register Hype Eventlistener
 You can register Hype Event listener using the following code in a script tag in [[Head HTML]]. You can also use the Hype Eventlistener in an external library you link to your page.
 
 ```javascript
-// (1) named function
 function HypeDocumentLoadCallback(hypeDocument, element, event) {
 	//your code goes here
 }
 
-// (2) making sure that window.HYPE_eventListeners is present and an array
 if("HYPE_eventListeners" in window === false) { window.HYPE_eventListeners = Array(); }
-// (3) register a Hype Eventlistener using a named function
 window.HYPE_eventListeners.push({"type":"HypeDocumentLoad", "callback":HypeDocumentLoadCallback});
 ```
-1. You can use a name function or an anonymous function
-Creating custom event and triggering Hype Events manually
 
+Creating custom event and triggering Hype Events manually
 --
-The regular [[Hype API]] doesn't offer a way to trigger events. But the following functionality found in the  [[Hype Runtime]] and tweaked to work as an extension allows to trigger Hype Events manually. If you register this as a [[Hype Extension]] you can trigger, forward and create Hype Events. 
+The regular [[Hype API]] doesn't offer a way to trigger events. But the following functionality found in the  [[Hype Runtime]] and tweaked to work as an extension allows triggering Hype Events manually. If you register this as a [[Hype Extension]] you can trigger, forward and create Hype Events. 
 
 ```javascript
 /**
