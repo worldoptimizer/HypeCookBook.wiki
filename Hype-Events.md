@@ -30,3 +30,46 @@ Fires each time Hype resolves a URL name when preparing resources for display or
 
 
 HypeLayoutRequest, HypeSceneUnload, HypeSceneLoad, HypeSymbolUnload, HypeSymbolLoad, HypeResourceLoad,, HypeTriggerCustomBehavior, HypeTimelineComplete and the new
+
+Register Hype Eventlistener
+--
+You can register Hype Event listener using the following code.
+```javascript
+	// (1) named function
+	function documentLoad(hypeDocument, element, event) {
+		//your code goes here
+	}
+
+	// (2) making sure that window.HYPE_eventListeners is present and an array
+	if("HYPE_eventListeners" in window === false) { window.HYPE_eventListeners = Array(); }
+	// (3) register a Hype Eventlistener using a named function
+	window.HYPE_eventListeners.push({"type":"HypeDocumentLoad", "callback":documentLoad});
+```
+1. You can use a name function or an anonymous function
+Creating custom event and triggering Hype Events manually
+--
+The regular [[Hype API]] doesn't offer a way to trigger events. But the following functionality found in the  [[Hype Runtime]] and tweaked to work as an extension allows to trigger Hype Events manually. If you register this as a [[Hype Extension]] you can trigger, forward and create Hype Events. 
+
+```javascript
+/**
+* hypeDocument.notifyEvent
+* @param {object} containing at least type as name of event
+* @param {HTMLDivElement} element
+*/
+hypeDocument.notifyEvent = function(event, element) {
+    var eventListeners = window['HYPE_eventListeners'];
+    if (eventListeners == null) {
+        return;
+    }
+    var result;
+    for (var i = 0; i < eventListeners.length; i++) {
+        if (eventListeners[i]['type'] == event['type'] && eventListeners[i]['callback'] != null) {
+            result = eventListeners[i]['callback'](this, element, event);
+            if (result === false) {
+                return false;
+            }
+        }
+    }
+    return result;
+};
+```
