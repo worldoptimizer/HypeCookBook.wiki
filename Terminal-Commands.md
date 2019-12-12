@@ -1,6 +1,6 @@
 # Default values
 
-Newly added resources are set to auto resize
+Newly added resources auto resize
 ---
 
 You can change the default option when new images are inserted to the document by using this command from the Terminal. This is unsupported and may potentially change in a future release.
@@ -13,7 +13,7 @@ You can change the default option when new images are inserted to the document b
 
 <sup>source: https://forums.tumult.com/t/png-files-fail-to-show-in-preview-safari/15708/5</sup>
 
-Autosave (Apple persistent) documents
+Autosave documents (Apple persistence) 
 ---
 
 This terminal option sets the auto save feature in Hype. There is also no guarantee that this option will always work with new OS or app updates.
@@ -26,10 +26,10 @@ This terminal option sets the auto save feature in Hype. There is also no guaran
 
 <sup>source: https://forums.tumult.com/t/disable-auto-save/15783/2</sup>
 
-Set GIF-Rendering engine
+GIF-Rendering engine
 ---
 
-That said, in Hype 3.5 and prior, Hype used Apple’s GIF export instead of ImageMagick’s. Overall we found the ImageMagick engine typically produces better results and lower sizes, but this is content dependent and not always the case. If you want to see what Apple’s engine can provide, there is a hidden preference that can be activated in the terminal.
+In Hype 3.5 and prior, Hype used Apple’s GIF export instead of ImageMagick’s. Overall the ImageMagick engine typically produces better results and lower sizes, but this is content dependent and not always the case. If you want to see what Apple’s engine can provide, there is a hidden preference that can be activated in the terminal.
 
 **Let Apple create the GIF**  
 `defaults write com.tumult.Hype4 AnimatedGIFEngine Apple`
