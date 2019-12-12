@@ -22,4 +22,17 @@ This terminal option sets the auto save feature in Hype. There is also no guaran
 
 <sup>source: https://forums.tumult.com/t/disable-auto-save/15783/2</sup>
 
+### Set GIF-Rendering engine
+That said, in Hype 3.5 and prior, Hype used Apple’s GIF export instead of ImageMagick’s. Overall we found the ImageMagick engine typically produces better results and lower sizes, but this is content dependent and not always the case. If you want to see what Apple’s engine can provide, there is a hidden preference that can be activated in the terminal.
+
+**Let Apple create the GIF**  
+`defaults write com.tumult.Hype4 AnimatedGIFEngine Apple`
+
+**Use ImageMagick built into Hype**  
+`defaults write com.tumult.Hype4 AnimatedGIFEngine`
+
+<sup>source: https://forums.tumult.com/t/problems-with-the-quality-of-gifs/16996/11</sup>
+
+
+
 
