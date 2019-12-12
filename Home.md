@@ -1,4 +1,5 @@
 Welcome to the HypeCookBook wiki!
+--
 
 This wiki is maintained on GitHub and contains little "gold nuggets" found on the Hype Forum. The forum can be visited at https://forums.tumult.com/
 
