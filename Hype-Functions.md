@@ -12,10 +12,12 @@ Hype Functions can be triggered from four different locations from within the ID
 
 Triggering Hype Functions from JavaScript
 --
-There are ways to trigger Hype Functions from the document scope. Each Hype Function is registered in the window scope under `window.HYPE_document[DOCUMENTNAME].function()[FUNCTIONNAME]`. DOCUMENTNAME would be your [[Hype Document Name]] and FUNCTIONNAME would be the name of the function you are trying to call.
+There are ways to trigger Hype Functions from the document scope. Each Hype Function is registered in the window scope under `window.HYPE.documents[DOCUMENTNAME].functions()[FUNCTIONNAME]`. DOCUMENTNAME would be your [[Hype Document Name]] and FUNCTIONNAME would be the name of the function you are trying to call.
 
 ```javascript
-TODO CODE EXAMPLE
+// Given you created a Hype Function called myFunction in your Hype document called 'index',
+// this is how you could call it from the window scope passing in the API, no element and no event.
+HYPE.documents.index.functions().myFunction( HYPE.documents.index, null, null);
 ```
 
 Hype Function Signature
