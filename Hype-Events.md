@@ -26,7 +26,7 @@ Return options
 HypeResourceLoad
 --
 Fires each time Hype resolves a URL name when preparing resources for display or while preloading resources. 
-* `element` is the `undefined`
+* `element` is `null`
 * `event.type` is a string containing `HypeResourceLoad`
 * `event.url` is a string containing the URL to the file
 
@@ -35,11 +35,66 @@ Return options
 * `return` a string containing the resource as Base64-encoding (works only on images/SVG)
 * Don't return anything to leave as is (in case your only observing)
 
+HypeTimelineComplete
+--
+Fires when a timeline reaches its end
+* `element` is the [[Hype Scene]] element
+* `event.type` is a string containing `HypeTimelineComplete`
+* `event.timelineName` is a string containing the name of the timeline
 
+Return options
+* `return` the value `false` to avoid firing any Hype Actions defined at the end of the timeline
+* Don't return anything to leave as is (in case your only observing)
 
+HypeSceneUnload
+--
+Fires when a Hype Scene is unloaded (when transitioning to another scene)
+* `element` is the [[Hype Scene]] element
+* `event.type` is a string containing `HypeSceneUnload`
 
+Return options
+* `return` the value `false` to switch scenes **without** firing scene unload actions defined in the IDE
+* Don't return anything to leave as is (in case your only observing)
 
-HypeLayoutRequest, HypeSceneUnload, HypeSceneLoad, HypeSymbolUnload, HypeSymbolLoad, HypeResourceLoad,, HypeTriggerCustomBehavior, HypeTimelineComplete and the new
+HypeSymbolLoad
+--
+Fires when a Hype Scene is unloaded (when transitioning to another scene)
+* `element` is the [[Hype Symbol]] element
+* `event.type` is a string containing `HypeSymbolLoad`
+
+Return options
+* No options available
+
+HypeSymbolUnload
+--
+Fires when a Hype Scene is unloaded (when transitioning to another scene)
+* `element` is the [[Hype Symbol]] element
+* `event.type` is a string containing `HypeSymbolUnload`
+
+Return options
+* No options available
+
+HypeTriggerCustomBehavior
+--
+Fires when a Hype Scene is unloaded (when transitioning to another scene)
+* `element` is `null`
+* `event.type` is a string containing `HypeTriggerCustomBehavior`
+* `event.customBehaviorName` is a string containing the name defined in the Hype IDE
+
+Return options
+* No options available
+
+HypeLayoutRequest
+--
+Fires when a Hype requests a layout refresh (also used on responsive behavior)
+* `element`  is the [[Hype Scene]] element
+* `event.type` is a string containing `HypeLayoutRequest`
+* `event.sceneName` is a string containing the current scene name
+* `event.layoutName` is a string containing the current layout name
+
+Return options
+* `return` a string containing a qualified layout name to switch to it
+
 
 Register Hype Eventlistener
 --
