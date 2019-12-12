@@ -18,6 +18,7 @@ HypeSceneLoad
 Fires when a scene is loaded.
 * `element` is the [[Hype Scene]] element
 * `event.type` is a string containing `HypeSceneLoad`
+
 Return options
 * `return` the value `false` switch scenes **without** firing scene load actions defined in the IDE and [[Timeline Actions]] at time index 00:00,00
 * `return` the value `true` or nothing at all proceeds as usual
