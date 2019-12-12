@@ -1,6 +1,6 @@
 Hype offers a built-in JavaScript [[code editor]] based on [[Tumult HyperEdit]] (currently being revamped as _Blaze_?!) offering limited access to the source of your [[Hype Project]]. The [[code editor]] can be used to edit [[Head HTML]] and the [[Hype Functions]].
 
-Triggering Hype Functions from within Hype IDE
+Triggering Hype Functions from within Hype
 --
 Hype Functions can be triggered from four different locations from within the IDE:
 
