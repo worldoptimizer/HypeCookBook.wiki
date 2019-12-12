@@ -21,7 +21,7 @@ Fires when a scene is loaded.
 
 Return options
 * `return` the value `false` switch scenes **without** firing scene load actions defined in the IDE and [[Timeline Actions]] at time index 00:00,00
-* `return` the value `true` or nothing at all proceeds as usual
+* Don't return anything to leave as is (in case your only observing)
 
 HypeResourceLoad
 --
