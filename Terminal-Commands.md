@@ -26,6 +26,25 @@ This terminal option sets the auto save feature in Hype. There is also no guaran
 
 <sup>source: https://forums.tumult.com/t/disable-auto-save/15783/2</sup>
 
+
+Show all browsers and not only Tumult approved ones
+---
+
+This terminal option disables the Tumult whitelist for allowed preview browsers.
+
+**Enable**  
+`defaults write com.tumult.Beta.Hype4 showOnlyApprovedPreviewBrowsers -bool YES`
+
+**Disable**  
+`defaults write com.tumult.Beta.Hype4 showOnlyApprovedPreviewBrowsers -bool NO`
+
+<sup>https://forums.tumult.com/t/no-love-for-brave/15578/2?u=maxzieb</sup>
+
+
+
+
+# Options
+
 GIF-Rendering engine
 ---
 
