@@ -1,4 +1,4 @@
-# Default values
+# Boolean settings
 
 Newly added resources auto resize
 ---
@@ -43,7 +43,7 @@ This terminal option disables the Tumult whitelist for allowed preview browsers.
 
 
 
-# Options
+# Other settings
 
 GIF-Rendering engine
 ---
