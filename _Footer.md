@@ -1,1 +1,1 @@
-[[Home]] |  [[Editing the wiki]]  |  [[Edit this page|_edit]]
+[[Home]] |  [[Editing the wiki]]
