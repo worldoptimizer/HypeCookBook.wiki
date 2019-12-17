@@ -1,4 +1,4 @@
-Hype offers a built-in JavaScript [[code editor]] based on [[Tumult HyperEdit]] (currently being revamped as [[Whisk]]) offering limited access to the source of your [[Hype Project]]. The [[code editor]] can be used to edit [[Head HTML]] and custom [[Hype Functions]].
+Hype offers a built-in JavaScript [[code editor]] based on [[Tumult HyperEdit|Whisk]] (currently being revamped as [[Whisk]]) offering limited access to the source of your [[Hype Project]]. The [[code editor]] can be used to edit [[Head HTML]] and custom [[Hype Functions]].
 
 Triggering Hype Functions from within Hype
 --
