@@ -1,1 +1,1 @@
-This is a code editor created by Tumult Inc. (formerly known as Tumult HyperEdit). The Editor is currently in Beta.
+This is a code editor created by Tumult Inc. (formerly known as Tumult HyperEdit). The Editor is currently in Beta. The editor is used in a stripped down verion inside of Tumult Hype.
