@@ -67,7 +67,7 @@ Return options
 
 HypeSymbolUnload
 --
-Fires when a Hype Symbol is unloaded (when transitioning to another scene). In case of a [[persistent symbol]] this event is never fired.
+Fires when a Hype Symbol is unloaded when transitioning to another scene. In case of a [[persistent symbol]] this event is never fired as this type of symbol is never unloaded and hence persistent.
 * `element` is the [[Hype Symbol]] element
 * `event.type` is a string containing `HypeSymbolUnload`
 
