@@ -58,7 +58,7 @@ Return options
 
 HypeSymbolLoad
 --
-Fires when a Hype Symbol is loaded when transitioning to a scene. In case of an [[regular symbol]] this event is fired on each scene transition if the symbol is present in the scene transitioned to. On the other hand in case of a [[persistent symbol]] this event fires only once when the [[persistent symbol]] is first used. Subsequent reveals of the [[persistent symbol]] don't trigger the event anymore, even if the [[persistent symbol]] wasn't present/visible in a previous scene. 
+Fires when a Hype Symbol is loaded when transitioning to a scene. In case of a [[regular symbol]] this event is fired on each scene transition if the symbol is present in the scene transitioned to. On the other hand in case of a [[persistent symbol]] this event fires only once when the [[persistent symbol]] is first used. Subsequent reveals of the [[persistent symbol]] don't trigger the event anymore, even if the [[persistent symbol]] wasn't present/visible in a previous scene. 
 * `element` is the [[Hype Symbol]] element
 * `event.type` is a string containing `HypeSymbolLoad`
 
