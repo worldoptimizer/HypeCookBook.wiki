@@ -3,7 +3,7 @@
 * [[Hype Functions]]
 * [[Hype Events]]
 
-Tips and Tricks
+## Tips and Tricks ##
 
 * [[Using querySelector|Using querySelector instead of getElementById]]
 
