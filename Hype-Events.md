@@ -7,11 +7,11 @@ Fires when the document has been loaded
 * `element` is the [[Hype Document]] element
 * `event.type` is a string containing `HypeDocumentLoad`
 
-HypeScenPrepareForDisplay
+HypeScenePrepareForDisplay
 --
 Fires before the scene is displayed. This callback has limited access to the [[Hype API]] as the [[Hype Scene]] isn't fully loaded yet. This event is great to prepare and change content.
 * `element` is the [[Hype Scene]] element
-* `event.type` is a string containing `HypeScenPrepareForDisplay`
+* `event.type` is a string containing `HypeScenePrepareForDisplay`
 
 HypeSceneLoad
 --
