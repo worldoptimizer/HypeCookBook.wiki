@@ -1,6 +1,3 @@
-querySelector 
---
-
 In most cases a `querySelector` is better than using `getElementById`. By nature Hype has multiple scenes and specially symbols and this mostly doesn't work for keeping ID's unique. Hype offers some workarounds that resulted in the function `hypeDocument.getElementbyId` abstracting the regular `document.getElementById` (using a lookup and scene scope) but I generally would advise to use `querySelector`. Read the following introduction:
 
 https://www.w3schools.com/jsref/met_document_queryselector.asp
@@ -20,8 +17,6 @@ var hypeSceneElm = document.getElementById(hypeDocument.currentSceneId());
 var searchResultElm = hypeSceneElm.querySelector('.whatEver');
 ```
 
----
-
 Scoping the search to your current document
 --
 In some cases you want to scope to the Hype Document (containing all scenes). In most cases it is recommended limiting the scoping to the scene, though (see above):
@@ -31,8 +26,6 @@ In some cases you want to scope to the Hype Document (containing all scenes). In
 var hypeDocElm = document.getElementById(hypeDocument.documentId());
 var searchResultElm = hypeDocElm.querySelector('.whatEver');
 ```
-
----
 
 querySelectorAll
 --
