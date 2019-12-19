@@ -1,4 +1,4 @@
-This is an overview on ways to include external code and extensions into your Hype project.
+This is an overview on ways to include external files (JavaScript, CSS etc.) and [[Hype extensions]] into your Hype project.
 
 Using code from GitHub with jsDelivr
 --
