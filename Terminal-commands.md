@@ -40,7 +40,18 @@ This terminal option disables the Tumult whitelist for allowed preview browsers.
 
 <sup>https://forums.tumult.com/t/no-love-for-brave/15578/2?u=maxzieb</sup>
 
+Use the full versions of the Hype Runtime (non-minified)
+---
 
+This terminal option enables the use of unminified versions of the [[Hype Runtime]]. Note that this option creates an error (404) when using the official Hype Runtime CDN as that doesn't include full runtime versions.
+
+**Enable**  
+`defaults write com.tumult.Hype4 UseFullHypeJSTemplate -bool YES`
+
+**Disable**  
+`defaults write com.tumult.Hype4 UseFullHypeJSTemplate -bool NO`
+
+<sup>https://forums.tumult.com/t/i-need-the-non-minified-version-of-the-code/14222/6?u=maxzieb</sup>
 
 
 # Other settings

@@ -10,8 +10,11 @@ Using jsDelivr's global Content Delivery Network (CDN) has some benefits. It is 
 * delivery speed and load balancing across mirror site around the globe
 * 
 
-## Drawbacks
+### Drawbacks
 
 * external server dependency (although in most cases a CDN beats a personal hosting provider).
 
-W.I.P.
+```html
+<script 
+```
+
