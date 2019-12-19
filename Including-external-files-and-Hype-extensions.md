@@ -16,7 +16,7 @@ Using jsDelivr's global Content Delivery Network (CDN) has some benefits. It is 
 
 ### Example
 
-In this example we are going to include the Hype Extension [Hype MissingSelectors](https://github.com/worldoptimizer/HypeMissingSelectors/)  by copying the following HTML into the head section of your project. 
+In the following example we are going to include the Hype Extension [Hype MissingSelectors](https://github.com/worldoptimizer/HypeMissingSelectors/) by copying the following HTML into the head section of our project. 
 
 ```html
 <script src="https://cdn.jsdelivr.net/gh/worldoptimizer/HypeMissingSelectors/HypeMissingSelectors.min.js"></script>
