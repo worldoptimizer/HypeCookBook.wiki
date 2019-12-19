@@ -6,7 +6,7 @@
 ## Tips and Tricks ##
 
 * [[Using querySelector|Using querySelector instead of getElementById]]
-* [[Including external code and extensions]]
+* [[Including external files and Hype extensions]]
 
 
 ## Undocumented Features ##
