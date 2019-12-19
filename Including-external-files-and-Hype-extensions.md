@@ -12,6 +12,7 @@ Using jsDelivr's global Content Delivery Network (CDN) has some benefits. It is 
 ### Drawbacks
 
 * external server dependency (although in most cases a CDN beats a personal hosting)
+* currently it is a free service but it includes the risk of maybe costing money or being shut down one day
 
 ### Example
 
@@ -21,4 +22,4 @@ In this example we are going to include the Hype Extension [Hype MissingSelector
 <script src="https://cdn.jsdelivr.net/gh/worldoptimizer/HypeMissingSelectors/HypeMissingSelectors.min.js"></script>
 ```
 
-Optionally, you can also use an SRI version or specific releases / version. Read more about that on  jsDelivr's global Content Delivery Network (CDN) landing page for the extension https://www.jsdelivr.com/package/gh/worldoptimizer/HypeMissingSelectors
+Optionally you can also link a SRI version or specific releases. Read more about that on the JsDelivr (CDN) page for this extension at https://www.jsdelivr.com/package/gh/worldoptimizer/HypeMissingSelectors
