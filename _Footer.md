@@ -5,4 +5,5 @@
 * Return to the [[welcome page|Home]] 
 * Learn about [[contributing | Editing the wiki]]
 * Consider making a [[donation|https://hypecookbook.de]]
+* Visit the [[landing page|https://hypecookbook.de]] for this project
 
