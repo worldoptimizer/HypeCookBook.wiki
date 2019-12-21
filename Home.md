@@ -9,4 +9,5 @@ This project is currently maintained by Max Ziebell and anybody willing to contr
 
 ---
 **Footnotes:**
-1. to learn more about wikis please visit the [GitHub documentation](https://help.github.com/en/github/building-a-strong-community/about-wikis)
+
+<sup>1. to learn more about wikis please visit the [GitHub documentation](https://help.github.com/en/github/building-a-strong-community/about-wikis)</sup>
