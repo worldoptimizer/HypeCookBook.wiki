@@ -5,7 +5,7 @@ This book is written as a wiki<sup>1</sup> and is maintained on GitHub. Its goal
 
 This project is currently maintained by Max Ziebell and anybody willing to contribute to the wiki pages. Please check the sidebar or use the search function to find a topic of interest. 
 
-*Note: the red links in the sidebar or in topics are pages yet to be created. Feel free to add them!*
+**Note:** *the red links in the sidebar or in topics are pages yet to be created. Feel free to add them!*
 
 ---
 **Footnotes:**
