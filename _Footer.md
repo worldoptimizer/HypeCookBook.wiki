@@ -7,3 +7,5 @@
 * Consider making a [[donation|https://hypecookbook.de]]
 * Visit the [[landing page|https://hypecookbook.de]] for this project
 
+![Become a sponsor of this project!](
+https://hypecookbook.de/media/uploads/0BywUAKTYRmP.jpg)
