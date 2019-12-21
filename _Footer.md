@@ -11,5 +11,4 @@
 
 ![Become a sponsor of this project!](
 https://hypecookbook.de/media/uploads/0BywUAKTYRmP.jpg)
-
-Double your support impact as GitHub is matching any sponsorship!
+<sup>Double your support impact as GitHub is matching any sponsorship!</sup>
