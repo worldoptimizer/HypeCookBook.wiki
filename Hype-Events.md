@@ -98,7 +98,7 @@ Return options
 
 Register Hype Eventlistener
 --
-You can register Hype Event listener using the following code in a script tag in [[Head HTML]]. You can also use the Hype Eventlistener in an external library you link to your page.
+You can register Hype Event listener using the following code in a script tag in [[Head HTML]]. You can also use the Hype Eventlistener in an external library you link to your page. This example registers the event [[HypeDocumentLoad|#HypeDocumentLoad]]   [HypeDocumentLoad](#HypeDocumentLoad)
 
 ```javascript
 function HypeDocumentLoadCallback(hypeDocument, element, event) {
