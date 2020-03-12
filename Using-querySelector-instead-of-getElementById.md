@@ -51,3 +51,24 @@ searchResultElm.forEach(function(currentElm, index){
 	
 });
 ```
+
+There is a compability sidenote, **NodeList.forEach** is not supported on older IE browsers. There is a [polyfill](https://developer.mozilla.org/en-US/docs/Web/API/NodeList/forEach#Polyfill), but if you don't want to use a Polyfill to support these browsers you can use a traditional loop:
+
+```javascript
+var hypeSceneElm = document.getElementById(hypeDocument.currentSceneId());
+var searchResultElm = hypeSceneElm.querySelectorAll('.whatEver');
+
+// traditional for loop
+for (var index=0; index<searchResultElm.length; index++) {
+  var currentElm = searchResultElm[index];
+
+	/* Use the following vars in here:
+		currentElm is the current element in the loop
+		index is the current index number in the loop
+	
+	PS: vars can be renamed to your desire, though
+	*/
+	
+}
+```
+
