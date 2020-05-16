@@ -1,4 +1,3 @@
-# getHypeDocument
 I often read about people that need the `hypeDocument` context while adding code into an DIV. In Hype this context actually doesn't know about the hypeDocument so this little helper solves that problem. The traditional approach found in the Tumult Hype docs requires hardcoding the document id. This approach makes retrieving the hypeDocument independent.
 <img src='https://forums.tumult.com/uploads/db2156/original/2X/5/505826a8db0e357e5b403ea6c6dd10345330315c.jpeg'>
 
