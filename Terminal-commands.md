@@ -70,5 +70,34 @@ In Hype 3.5 and prior, Hype used Apple’s GIF export instead of ImageMagick’s
 <sup>source: https://forums.tumult.com/t/problems-with-the-quality-of-gifs/16996/11</sup>
 
 
+Seeing arguments and capturing output from [[Exportscripts]]
+--
+
+In the course of developing an Export Script, you may be curious to get better visibility into what is being passed to your Script, and the output that Hype sees. You can enable Hype to log via enabling this default:
+
+**Enable**  
+`defaults write com.tumult.Hype4 enableExportScriptDebugLogging -bool YES`
+
+**Disable**  
+`defaults write com.tumult.Hype4 enableExportScriptDebugLogging -bool NO`
+
+Or, if you are using a beta version of Hype, you must use this command:
+
+defaults write com.tumult.Beta.Hype4 enableExportScriptDebugLogging -bool YES
+
+**Enable**  
+`defaults write com.tumult.Beta.Hype4 enableExportScriptDebugLogging -bool YES`
+
+**Disable**  
+`defaults write com.tumult.Beta.Hype4 enableExportScriptDebugLogging -bool NO`
+
+You can then view the output by running this command in the Terminal (Sierra):
+
+`log stream --style syslog --predicate '(processImagePath contains[c] "hype") && (category != "security_exception")'`
+
+<sup>source: https://github.com/tumult/hype-export-scripts</sup>
+
+
+
 
 
