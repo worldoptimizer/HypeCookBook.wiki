@@ -83,8 +83,6 @@ In the course of developing an Export Script, you may be curious to get better v
 
 Or, if you are using a beta version of Hype, you must use this command:
 
-defaults write com.tumult.Beta.Hype4 enableExportScriptDebugLogging -bool YES
-
 **Enable**  
 `defaults write com.tumult.Beta.Hype4 enableExportScriptDebugLogging -bool YES`
 
