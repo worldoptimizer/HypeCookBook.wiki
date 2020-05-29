@@ -1,5 +1,17 @@
 # Boolean settings
 
+
+Use color picker pop over
+---
+
+You can change the default behavior of the color picker to float or be a popover (being the default).
+
+**Enable**  
+`defaults write com.tumult.Hype4 useColorPickerPopOver -bool YES`
+
+**Dsiable**  
+`defaults write com.tumult.Hype4 useColorPickerPopOver -bool NO`
+
 Newly added resources auto resize
 ---
 
