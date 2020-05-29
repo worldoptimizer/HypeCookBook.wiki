@@ -109,12 +109,13 @@ You can then view the output by running this command in the Terminal (Sierra):
 
 <sup>source: https://github.com/tumult/hype-export-scripts</sup>
 
-## The following features are without source and taken from Hype source
+# The following features are from the Hype.app resource folder
+**Use at own risk.**
 
 Opens a color editor to change the appearance of Hype
 ---
 
-This tool was probably used to create the darkmode. You can load and save color settings with it. Use at own risk.
+This tool was probably used to create the darkmode. You can load and save color settings with it. 
 
 **Enable**  
 `defaults write com.tumult.Hype4 ShowColorEditorOnLaunch -bool YES`
@@ -126,7 +127,7 @@ This tool was probably used to create the darkmode. You can load and save color 
 Show license processor, document number and build number
 ---
 
-This shows some additional information about the app and the document. Some can be anyway found under "about" but maybe still useful to somebody. Use at own risk.
+This shows some additional information about the app and the document. Some can be anyway found under "about" but maybe still useful to somebody.
 
 **Enable**  
 `defaults write com.tumult.Hype4 ShowTitlebarBuildInformationButton -bool YES`
