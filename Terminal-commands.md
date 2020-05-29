@@ -1,20 +1,6 @@
 # Boolean settings
 
 
-Use color picker pop over
----
-
-You can change the default behavior of the color picker to float or be a popover (being the default).
-
-**Enable**  
-`defaults write com.tumult.Hype4 useColorPickerPopOver -bool YES`
-
-**Disable**  
-`defaults write com.tumult.Hype4 useColorPickerPopOver -bool NO`
-
-<sup>source: https://forums.tumult.com/t/floating-color-picker/18625/2</sup>
-
-
 Newly added resources auto resize
 ---
 
@@ -27,6 +13,19 @@ You can change the default option when new images are inserted to the document b
 `defaults write com.tumult.Hype4 newResourcesAreSetToAutoResize -bool NO`
 
 <sup>source: https://forums.tumult.com/t/png-files-fail-to-show-in-preview-safari/15708/5</sup>
+
+Use color picker pop over
+---
+
+You can change the default behavior of the color picker to float or be a popover (being the default).
+
+**Enable**  
+`defaults write com.tumult.Hype4 useColorPickerPopOver -bool YES`
+
+**Disable**  
+`defaults write com.tumult.Hype4 useColorPickerPopOver -bool NO`
+
+<sup>source: https://forums.tumult.com/t/floating-color-picker/18625/2</sup>
 
 Autosave documents (Apple persistence) 
 ---
