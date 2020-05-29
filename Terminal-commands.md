@@ -108,29 +108,3 @@ You can then view the output by running this command in the Terminal (Sierra):
 `log stream --style syslog --predicate '(processImagePath contains[c] "hype") && (category != "security_exception")'`
 
 <sup>source: https://github.com/tumult/hype-export-scripts</sup>
-
-# Features found in the Hype.app folder
-**Use at own risk.**
-
-Show Color Editor (for Hype IDE)
----
-
-This tool was probably used to create the darkmode. You can load and save color settings with it. 
-
-**Enable**  
-`defaults write com.tumult.Hype4 ShowColorEditorOnLaunch -bool YES`
-
-**Disable**  
-`defaults write com.tumult.Hype4 ShowColorEditorOnLaunch -bool NO`
-
-
-Show titlebar build information
----
-
-This shows some additional information about the build and the document in the titlebar (license processor, build-ID's). Some can be anyway found under "about" but maybe still useful to somebody.
-
-**Enable**  
-`defaults write com.tumult.Hype4 ShowTitlebarBuildInformationButton -bool YES`
-
-**Disable**  
-`defaults write com.tumult.Hype4 ShowTitlebarBuildInformationButton -bool NO`
