@@ -132,5 +132,5 @@ This shows some additional information about the app and the document. Some can 
 **Enable**  
 `defaults write com.tumult.Hype4 ShowTitlebarBuildInformationButton -bool YES`
 
-**Disable** 
+**Disable**  
 `defaults write com.tumult.Hype4 ShowTitlebarBuildInformationButton -bool NO`
