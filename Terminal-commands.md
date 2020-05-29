@@ -112,7 +112,7 @@ You can then view the output by running this command in the Terminal (Sierra):
 # Features found in the Hype.app folder
 **Use at own risk.**
 
-Show Color Editor (of Hype)
+Show Color Editor (for Hype IDE)
 ---
 
 This tool was probably used to create the darkmode. You can load and save color settings with it. 
