@@ -9,8 +9,11 @@ You can change the default behavior of the color picker to float or be a popover
 **Enable**  
 `defaults write com.tumult.Hype4 useColorPickerPopOver -bool YES`
 
-**Dsiable**  
+**Disable**  
 `defaults write com.tumult.Hype4 useColorPickerPopOver -bool NO`
+
+<sup>source: https://forums.tumult.com/t/floating-color-picker/18625/2</sup>
+
 
 Newly added resources auto resize
 ---
