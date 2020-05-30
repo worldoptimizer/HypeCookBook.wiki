@@ -64,13 +64,3 @@ Show browser compatibility warnings before export
 **Disable**  
 `defaults write com.tumult.Hype4 showBrowserCompatibilityWarningsBeforeExport -bool NO`
 
-
-Show browser compatibility warnings before export
----
-
-**Enable**  
-`defaults write com.tumult.Hype4 showBrowserCompatibilityWarningsBeforeExport -bool YES`
-
-**Disable**  
-`defaults write com.tumult.Hype4 showBrowserCompatibilityWarningsBeforeExport -bool NO`
-
