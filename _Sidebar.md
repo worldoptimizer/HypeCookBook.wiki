@@ -11,7 +11,8 @@
 * [[Extend the functionality of Hype with Python|Exportscripts]]
 
 
-## Undocumented Features ##
+## Unsupported Features ##
 * [[Terminal Commands]]
+* [[Undocumented terminal commands]]
 * [[Hype IDE Inspector]]
 
