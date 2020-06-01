@@ -1,16 +1,5 @@
 # Use at own risk.
-*Features found in the Hype.app*
-
-Show Color Editor (for Hype IDE)
----
-
-This tool was probably used to create the darkmode. You can load and save color settings with it. 
-
-**Enable**  
-`defaults write com.tumult.Hype4 ShowColorEditorOnLaunch -bool YES`
-
-**Disable**  
-`defaults write com.tumult.Hype4 ShowColorEditorOnLaunch -bool NO`
+*Features found in the Hype.app but the mostly have UI in the app anyway.*
 
 
 Show titlebar build information
