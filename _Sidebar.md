@@ -9,7 +9,7 @@
 * [[Using querySelector|Using querySelector instead of getElementById]]
 * [[Including external files and Hype Extensions]]
 * [[Fetching hypeDocument from within a rectangle|getHypeDocument]]
-* [[Extend the functionality of Hype with Python|Exportscripts]]
+* [[Extend the functionality of Hype with Python|Export Scripts]]
 
 
 ## Unsupported Features ##
