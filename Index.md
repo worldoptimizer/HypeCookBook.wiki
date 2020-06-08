@@ -35,4 +35,4 @@ _Currently, I am working on Hype Export Magic. Stay tuned!_
 ***
 
 ## Tools
-[[Wisk]]
+[[Whisk]]
