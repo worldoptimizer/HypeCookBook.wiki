@@ -23,9 +23,9 @@ When interactivity turns into scripting these topics will get you started:
 
 [Triggering Hype Functions from within Hype](Hype-Functions#triggering-hype-functions-from-within-hype)
 
-[Hype Function Signature](Hype-Functions#hype-function-signature)
-
 [Triggering Hype Functions from JavaScript](Hype-Functions#triggering-hype-functions-from-javascript)
+
+[Hype Function Signature](Hype-Functions#hype-function-signature)
 
 ***
 
