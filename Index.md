@@ -23,7 +23,7 @@ Here is a growing list of topics you can find in this wiki:
 
 ***
 
-## Base Extensions
+## Extensions
 [[Hype Animation Frame]], [[Hype Mutation Observer]], [[Hype Mutation Observer]]
 
 ***
