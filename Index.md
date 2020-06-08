@@ -1,7 +1,5 @@
-Here is a growing list of topics you can find in this wiki:
+Here is a growing list of topics you can find in this wiki (work in progress):
 
-
-## Code
 ### [[Hype Functions]]
 
 [Triggering Hype Functions from within Hype](Hype-Functions#triggering-hype-functions-from-within-hype), [Hype Function Signature](Hype-Functions#hype-function-signature), [Triggering Hype Functions from JavaScript](Hype-Functions#triggering-hype-functions-from-javascript), 
