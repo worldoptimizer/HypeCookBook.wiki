@@ -45,5 +45,5 @@ The content of `element` is context depended and contains …
 * … the element the action targeted, if triggered on the [[Action Panel]]
 
 ### event
-Contains in many cases context relevant information but at least always a `name` containing the [[Hype Event]] the Hype Function was called in.
+Contains in many cases context relevant information but at least always a `name` containing the [[Hype Event|Hype Events]] the Hype Function was called in.
 
