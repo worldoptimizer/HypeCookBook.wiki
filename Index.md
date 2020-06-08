@@ -51,9 +51,9 @@ These links introduce you to some essential concepts and extensions for advanced
 
 ***
 
-### Export Scripts
+### Export scripts
 
-Currently, I am working on Hype Export Magic. Stay tuned for some exciting content, articles and lookups.
+Currently, I am working on Hype Export Magic. Stay tuned for some exciting content, articles and lookups. The [[Export scripts]] section is the place you will find the upcoming content.
 
 ***
 
