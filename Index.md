@@ -4,11 +4,13 @@ Here is a growing list of topics you can find in this wiki:
 ## Code
 ### [[Hype Functions]]
 
+[Triggering Hype Functions from within Hype](Hype-Functions#triggering-hype-functions-from-within-hype), [Hype Function Signature](Hype-Functions#hype-function-signature), [Triggering Hype Functions from JavaScript](Hype-Functions#triggering-hype-functions-from-javascript), 
+
 ***
 
 ### [[Hype Interface]]
 
-[[Document Panel]], [[Symbol Panel]], [[Action Panel]]
+[[Document Panel]], [[Symbol Panel]], [[Action Panel]], [[Hype Scene]]
 
 ### Adding logic to your project
 
