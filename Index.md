@@ -57,5 +57,15 @@ Currently, I am working on Hype Export Magic. Stay tuned for some exciting conte
 
 ***
 
+### Unsupported Features
+
+[[Terminal Commands]]
+
+[[Undocumented terminal commands]]
+
+[[Hype IDE Inspector]]
+
+***
+
 ### Tools, Technologies and further reads
 [Tumult Hype](https://tumult.com/hype/), [Python](https://www.python.org/), [JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript), [[Whisk]]
