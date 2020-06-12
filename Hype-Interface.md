@@ -26,7 +26,7 @@ This book isn't about onboarding or first steps but rather about tips & tricks, 
 
 ![Interface2](Hype-Interface.assets/Interface2.png)
 
-## Expanded Interface explained with bullet points
+## Expanded interface explained with bullet points
 
 1. Icon for a scene with multiple [[layouts|Hype Layouts]]
 2. Layout panel with different layout stages associated to the selected scene
