@@ -1,8 +1,10 @@
 This book isn't about onboarding or first steps but rather about tips & tricks, extensions and advanced features. That said, a  brief section about the interface is needed to establish a shared terminology. For an extensive onboarding and introduction to Hype, please buy and read the excellent tangible "[A Book About Hype](https://www.lulu.com/en/en/shop/michael-garofalo/a-book-about-hype/hardcover/product-49qk9k.html)" by [Photics](https://photics.com/books/a-book-about-hype/).
 
-## Default interface explained with bullet points.
+---
 
 ![Interface1](Hype-Interface.assets/Interface1.png)
+
+## Default interface explained with bullet points.
 
 1. Toggles for the [[scene|Hype Scene]] sidebar and the layout sidebar
 2. [[Elements|Hype Elements]] dropdown for [[elements|Hype Elements]] supported in Hype. Choosing on will spawn it on the Stage
@@ -20,11 +22,11 @@ This book isn't about onboarding or first steps but rather about tips & tricks, 
 12. Timeline panel that displays a list of the elements on stage and associated animations across the timeline
 13. Property panel displays default and additional properties of an animation and the associated key frames across the timeline
 
-
-
-## Expanded Interface explained with bullet points
+---
 
 ![Interface2](Hype-Interface.assets/Interface2.png)
+
+## Expanded Interface explained with bullet points
 
 1. Icon for a scene with multiple [[layouts|Hype Layouts]]
 2. Layout panel with different layout stages associated to the selected scene
