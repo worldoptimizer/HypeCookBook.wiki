@@ -1,10 +1,10 @@
 ![Interface1](Hype-Interface.assets/Interface1.png)
 
-This book isn't about onboarding or first steps but rather about tips & tricks, extensions and advanced features. That said, the section about onboarding and explaining the interface can't be missing but will be very brief. For an extensive book about that please buy the excellent tangible "[A Book About Hype](https://www.lulu.com/en/en/shop/michael-garofalo/a-book-about-hype/hardcover/product-49qk9k.html)" by [Photics](https://photics.com/books/a-book-about-hype/).
+This book isn't about onboarding or first steps but rather about tips & tricks, extensions and advanced features. That said, a  section about interface functions and terminology is needed to esablish and shared understanding, but it will be very brief. For an extensive onboarding and introduction to Hype, please buy and read the excellent tangible "[A Book About Hype](https://www.lulu.com/en/en/shop/michael-garofalo/a-book-about-hype/hardcover/product-49qk9k.html)" by [Photics](https://photics.com/books/a-book-about-hype/).
 
 Interface explained with bullet points.
 
-1. Toggles for [[scene sidebar and the layout sidebar
+1. Toggles for [[scene|Hype Scene]] sidebar and the layout sidebar
 2. [[Elements|Hype Elements]] dropdown for [[elements|Hype Elements]] supported in Hype. Choosing on will spawn it on the Stage
    * Text, Button, Textured Button, Image Video, Audio, Sprite Sheet, HTML Widget, Rectangle, Rounded Rectangle, Ellipse, Polygon, Vector Shape and Pencil
 3. Symbol dropdown to create new symbols and persistent [[symbols|Hype Symbols]]. This dropdown also includes options to convert selected [[elements|Hype Elements]] on the stage to either of the [[symbol|Hype Symbols]] types
