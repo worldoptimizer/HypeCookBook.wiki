@@ -1,10 +1,10 @@
-![Interface1](Hype-Interface.assets/Interface1.png)
-
 This book isn't about onboarding or first steps but rather about tips & tricks, extensions and advanced features. That said, a  brief section about the interface is needed to establish a shared terminology. For an extensive onboarding and introduction to Hype, please buy and read the excellent tangible "[A Book About Hype](https://www.lulu.com/en/en/shop/michael-garofalo/a-book-about-hype/hardcover/product-49qk9k.html)" by [Photics](https://photics.com/books/a-book-about-hype/).
 
-## Interface explained with bullet points.
+## Default interface explained with bullet points.
 
-1. Toggles for [[scene|Hype Scene]] sidebar and the layout sidebar
+![Interface1](Hype-Interface.assets/Interface1.png)
+
+1. Toggles for the [[scene|Hype Scene]] sidebar and the layout sidebar
 2. [[Elements|Hype Elements]] dropdown for [[elements|Hype Elements]] supported in Hype. Choosing on will spawn it on the Stage
    * Text, Button, Textured Button, Image Video, Audio, Sprite Sheet, HTML Widget, Rectangle, Rounded Rectangle, Ellipse, Polygon, Vector Shape and Pencil
 3. Symbol dropdown to create new symbols and persistent [[symbols|Hype Symbols]]. This dropdown also includes options to convert selected [[elements|Hype Elements]] on the stage to either of the [[symbol|Hype Symbols]] types
@@ -19,3 +19,24 @@ This book isn't about onboarding or first steps but rather about tips & tricks, 
 11. Controls bar allow you to control the animation playback to preview scene in the application. This bar also contains a time index comprised of *Minutes:Seconds,Frames* and a timeline scale slider
 12. Timeline panel that displays a list of the elements on stage and associated animations across the timeline
 13. Property panel displays default and additional properties of an animation and the associated key frames across the timeline
+
+
+
+## Expanded Interface explained with bullet points
+
+![Interface2](Hype-Interface.assets/Interface2.png)
+
+1. Icon for a scene with multiple [[layouts|Hype Layouts]]
+2. Layout panel with different layout stages associated to the selected scene
+3. Rectangle element (<div>) currently being animated
+4.  [[Motion path|Hype Motion Path]] animation using a Bézier curve for the selected element
+5. Activated record button that enables automatic creation of key frames
+6. Play head indicating the position in the timeline
+7. Animation for the element called "Rectangle"
+8. Key frames for the current animation (filled diamond shapes that are outlined if selected)
+9. "Tween" indicating that between two key frames a value change occurs
+10. Easing functions dropdown showing the ease "Ease In Out". The dropdown allows to choose an easing function and additionally to create custom easing functions based on a Bézier curve or on a math function
+11. List of default properties and the ones that are being animated. Properties can be toggled off and on individually or in default groups with this small down arrow attached to the panel
+12. Expanded resource panel with a type drowpdown filter and a search function
+13. Icon of a image resource with unassigned retina fallback slot
+14. Options for the selected resource and a dropdown for external editors associated with the resource type by the operating system
