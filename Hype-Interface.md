@@ -2,7 +2,7 @@
 
 This book isn't about onboarding or first steps but rather about tips & tricks, extensions and advanced features. That said, a  brief section about the interface is needed to establish a shared terminology. For an extensive onboarding and introduction to Hype, please buy and read the excellent tangible "[A Book About Hype](https://www.lulu.com/en/en/shop/michael-garofalo/a-book-about-hype/hardcover/product-49qk9k.html)" by [Photics](https://photics.com/books/a-book-about-hype/).
 
-Interface explained with bullet points.
+## Interface explained with bullet points.
 
 1. Toggles for [[scene|Hype Scene]] sidebar and the layout sidebar
 2. [[Elements|Hype Elements]] dropdown for [[elements|Hype Elements]] supported in Hype. Choosing on will spawn it on the Stage
