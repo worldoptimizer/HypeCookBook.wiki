@@ -1,6 +1,6 @@
 ![Interface1](Hype-Interface.assets/Interface1.png)
 
-This book isn't about onboarding or first steps but rather about tips & tricks, extensions and advanced features. That said, a  brief section about interface functions and terminology is needed to establish and shared understanding. For an extensive onboarding and introduction to Hype, please buy and read the excellent tangible "[A Book About Hype](https://www.lulu.com/en/en/shop/michael-garofalo/a-book-about-hype/hardcover/product-49qk9k.html)" by [Photics](https://photics.com/books/a-book-about-hype/).
+This book isn't about onboarding or first steps but rather about tips & tricks, extensions and advanced features. That said, a  brief section about the interface is needed to establish a shared terminology. For an extensive onboarding and introduction to Hype, please buy and read the excellent tangible "[A Book About Hype](https://www.lulu.com/en/en/shop/michael-garofalo/a-book-about-hype/hardcover/product-49qk9k.html)" by [Photics](https://photics.com/books/a-book-about-hype/).
 
 Interface explained with bullet points.
 
