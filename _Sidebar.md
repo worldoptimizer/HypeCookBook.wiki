@@ -1,5 +1,6 @@
 ## Topics ##
 
+* [[Hype Interface]]
 * [[Hype Functions]]
 * [[Hype Events]]
 * [[Hype Runtime]]
