@@ -19,7 +19,7 @@ var searchResultElm = hypeSceneElm.querySelector('.whatEver');
 
 Scoping the search to your current document
 --
-In some cases you want to scope to the Hype Document (containing all scenes). In most cases it is recommended limiting the scoping to the scene, though (see above):
+In some cases you want to scope to the Hype Document (containing all scenes). In most cases, it is recommended limiting the scoping to the scene, though (see above):
 
 ```javascript
 // Example search while fetching a document container first
@@ -72,7 +72,7 @@ for (var index=0; index<searchResultElm.length; index++) {
 }
 ```
 
-Useful selectors
+Scoping selectors to the current scene
 ---
 Inside a Hype Event or a Hype Function you can get the current scene element by using the `getElementById` with the scene id using the following code:
 ```
