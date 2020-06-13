@@ -72,3 +72,9 @@ for (var index=0; index<searchResultElm.length; index++) {
 }
 ```
 
+Further reads
+--
+This article gives a great overview on CSS selectors and as querySelector and querySelectorAll use them you can make the most of them once you understand the full scope of possibilities:
+
+https://code.tutsplus.com/tutorials/the-30-css-selectors-you-must-memorize--net-16048
+
