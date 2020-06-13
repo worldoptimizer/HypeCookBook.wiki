@@ -1,17 +1,25 @@
+![CleanShot 2020-06-14 at 00.33.26@2x](Hype-Layouts.assets/CleanShot 2020-06-14 at 00.33.26@2x.png)
+
 Responsive design emerged when the web started showing up on smaller screen sizes. The now established way to deal with responsive design is derived from a separation of content and design putting rules for different screen sizes into so called media queries. These are based on the available horizontal viewport width of the device screen and fluently break the content in to a vertical scroll pane. One important prerequisite is to think about these rules as circumstance of technology, history and habit. Hence, we could also have ended up using infinite plane that scroll in many directions or a horizontal scroll. In fact, the first emergence of the responsive web was tacked onto existing web pages made for desktop computer with 15 to 17-inch monitors. These responsive additions used a hard switch delivering an alternative version of the content for a mobile audience much like the first iteration of mobile content in a world before smartphones (Wireless Application Protocol).
 
 ## Responsive design in Hype
 
-Hype derived its solution to responsive design by its origin as an animation application and ambition to honor the habits, labor and love for classical animation. Hence, it had to support absolute positioning and stage as part of its solution. To start width Hype already allows the pinning of elements, groups and symbols on a per scene basis giving you a big variety of layout options in a single layout setup (default). Should pinning not be sufficient Hype supports variations of your scene called layouts. They are by default driven by the width of the Hype document and it that sense distinct to the common notion of driving them based on the width of the screen. This makes sense as the Hype document width is  the key driver in most cases to make layout switches useful. 
+Hype derived its solution to responsive design by its origin as an animation application and ambition to honor the habits, labor and love for classical animation. Hence, it had to support absolute positioning and stage as part of its solution. To start width Hype already allows the pinning of elements, groups and symbols on a per scene basis giving you a big variety of layout options in a single layout setup (default). Should pinning not be sufficient Hype supports variations of your scene called layouts. They are by default driven by the width of the Hype document and it that sense distinct to the common notion of driving them based on the width of the screen. This makes sense as the Hype document width is  the key driver in most cases to make layout switches useful. ![CleanShot 2020-06-14 at 00.31.33@2x](Hype-Layouts.assets/CleanShot 2020-06-14 at 00.31.33@2x.png)
 
 ## Behind the scenes of layouts
 
 Hype layouts under the hood are distinct Hype scenes and each deliver a unique design space. This differs from the now established way of doing responsive design by reusing the same content with a different set of rules (media queries). The way Hype solves responsive design with layouts introduces by default redundancy in content. This makes sense for an animation package as things might need different motion paths, animation timelines or design choices. It is a thing a traditional trained or younger web designer has to embrace and not fight against when choosing Hype for animation or a web project. It offers many benefits concerning direct design choices that take each layout serious without the overhead of understanding complicated rules. Also, if you set your Hype document to 100% width on a web page and position it without margins your layouts should match up with regular responsive design media queries.
 
+![Hype_scene](Hype-Layouts.assets/Hype_scene.png)
+
+
+
 
 ## Define your own responsive design rules
 
 Another benefit of layouts in Hype is the fact that they are switched by the runtime. The internal switching mechanism therefor can be overridden and tailored to your needs. This gives you the possibility to switch design on any other rule or data you can come up with or have access to via JavaScript. The Hype event needed to influence layout switching is called [HypeLayoutRequest](Hype-Events#hypelayoutrequest) and should return the desired layout name.
+
+
 
 ## Syncing content across layouts
 
