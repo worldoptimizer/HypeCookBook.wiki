@@ -7,7 +7,7 @@ Scoping the search to your current scene
 `document.querySelector` is searching from a document level but can also be used from each HTMLNode element, so I always get the node element of my current Hype document to scope `querySelector` search to only the current document or even better the current scene. In a Hype function this looks like this (given the latest release of Hype):
 
 
-![image|689x320](https://hypecookbook.de/media/uploads/L7kAPoaSKBrv.png)   
+   ![querySelector](Using-querySelector-instead-of-getElementById.assets/querySelector.png)
 ```javascript
 // Example search assuming element to be a valid scene container:
 var searchResultElm = element.querySelector('.whatEver');
@@ -33,7 +33,7 @@ As `querySelector` always returns a single (first) found element (or null) there
 
 https://www.w3schools.com/jsref/met_document_queryselectorall.asp
 
-![image|690x370](https://hypecookbook.de/media/uploads/owk7g0iX_TdW.png) 
+![querySelectorAll_loop](Using-querySelector-instead-of-getElementById.assets/querySelectorAll_loop.png)
 
 ```javascript
 var hypeSceneElm = document.getElementById(hypeDocument.currentSceneId());
@@ -77,7 +77,7 @@ Useful selectors
 Inside a Hype Event or a Hype Function you can get the current scene element by using the `getElementById` with the scene id using the following code:
 ```
 var sceneElm = document.getElementById(hypeDocument.currentSceneId());
-``` 
+```
 
 Using the `sceneElm` limits your searches with `querySelector` and `querySelectorAll` to the scope of the current scene. With the following example you target all Hype elements in a scene. 
 
