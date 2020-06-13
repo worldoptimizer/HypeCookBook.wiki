@@ -2,7 +2,7 @@ Responsive design emerged when the web started showing up on smaller screen size
 
 ## Responsive design in Hype
 
-Hype derived its solution to responsive design by its origin as an animation application and ambition to honor the habits, labor and love for classical animation. Hence, it had to keep the absolute positioning and stage part of the solution. First, it allows pinning elements groups and symbols on a per scene basis giving you a big variety of options in single layout (default) setup. Should that ever not be sufficient Hype supports variations of your scene called layouts. They are by default driven by the width of the Hype document and it that sense distinct to the common notion of driving them based on the width of the screen. This makes sense as the Hype document width is  the key driver in most cases to make layout switches useful. 
+Hype derived its solution to responsive design by its origin as an animation application and ambition to honor the habits, labor and love for classical animation. Hence, it had to support absolute positioning and stage as part of its solution. To start width Hype already allows the pinning of elements, groups and symbols on a per scene basis giving you a big variety of layout options in a single layout setup (default). Should pinning not be sufficient Hype supports variations of your scene called layouts. They are by default driven by the width of the Hype document and it that sense distinct to the common notion of driving them based on the width of the screen. This makes sense as the Hype document width is  the key driver in most cases to make layout switches useful. 
 
 ## Behind the scenes of layouts
 
