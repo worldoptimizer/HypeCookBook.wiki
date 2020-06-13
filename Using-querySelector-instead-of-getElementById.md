@@ -72,18 +72,6 @@ for (var index=0; index<searchResultElm.length; index++) {
 }
 ```
 
-Scoping selectors to the current scene
----
-Inside a Hype Event or a Hype Function you can get the current scene element by using the `getElementById` with the scene id using the following code:
-```
-var sceneElm = document.getElementById(hypeDocument.currentSceneId());
-``` 
-
-Using the `sceneElm` limits your searches with `querySelector` and `querySelectorAll` to the scope of the current scene. With the following example you target all Hype elements in a scene. 
-
-```
-sceneElm.querySelectorAll('.HYPE_element');
-```
 
 
 Further reads
