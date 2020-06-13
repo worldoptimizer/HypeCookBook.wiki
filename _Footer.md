@@ -10,5 +10,4 @@
 ### Sponsorship:
 **Double your support impact** as currently GitHub is matching any [sponsorship](https://github.com/sponsors/worldoptimizer). 
 
-[![Become a sponsor of this project!](
-https://hypecookbook.de/media/uploads/0BywUAKTYRmP.jpg)](https://github.com/sponsors/worldoptimizer)
+[![Become a sponsor of this project!](_Footer.assets/become_a_sponsor.jpg)](https://github.com/sponsors/worldoptimizer)
