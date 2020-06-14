@@ -23,7 +23,7 @@ Hype layouts under the hood are distinct Hype scenes and each deliver a unique d
 
 ## Define your own responsive design rules
 
-Another benefit of layouts in Hype is the fact that they are switched by the runtime. The internal switching mechanism therefor can be overridden and tailored to your needs. This gives you the possibility to switch design on any other rule or data you can come up with or have access to via JavaScript. The Hype event needed to influence layout switching is called [HypeLayoutRequest](Hype-Events#hypelayoutrequest) and should return the desired layout name. To use device inforamtion or run one of the known CSS queries in JavaScript please look up [window.matchMedia](https://www.w3schools.com/jsref/met_win_matchmedia.asp).
+Another benefit of layouts in Hype is the fact that they are switched by the runtime. The internal switching mechanism therefor can be overridden and tailored to your needs. This gives you the possibility to switch design on any other rule or data you can come up with or have access to via JavaScript. The Hype event needed to influence layout switching is called [HypeLayoutRequest](Hype-Events#hypelayoutrequest) and should return the desired layout name. To use device information or run one of the known CSS queries in JavaScript please look up [window.matchMedia](https://www.w3schools.com/jsref/met_win_matchmedia.asp).
 
 
 
