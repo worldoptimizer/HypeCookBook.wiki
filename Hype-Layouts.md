@@ -8,7 +8,7 @@ Responsive design emerged when the web started showing up on smaller screen size
 
 ## Breakpoints
 
-<img align="right" width="400" height="auto" src="https://raw.githubusercontent.com/wiki/worldoptimizer/HypeCookBook/Hype-Layouts.assets/responsive.png">Hype uses document releated breakpoints and offers a varity of presets. Each new layout is valid and shown for any size from the breakpoint up to the next one or to infinity for the last breakpoint. The built in layouts are only a helper and set the Breakpoint Width. To find commonly used breakpoints maybe not listed in Hype's Apple centric list visit the following [article on w3schools.com](https://www.w3schools.com/howto/howto_css_media_query_breakpoints.asp) listing many more devices and associated typical device breakpoints.
+<img align="right" width="400" height="auto" src="https://raw.githubusercontent.com/wiki/worldoptimizer/HypeCookBook/Hype-Layouts.assets/responsive.png">Hype uses document releated breakpoints and offers a varity of presets. Each new layout is valid and shown for any size from the breakpoint up to the next one or to infinity for the last breakpoint. The built in layouts are only a helper and set the Breakpoint Width. Selecting a device in Hype isn't any diffrent then setting the Break Point width to the same value. In most cases two layouts suffice one for small mobile screen and one for the dektop view. 
 
 ## 
 
@@ -23,7 +23,7 @@ Hype layouts under the hood are distinct Hype scenes and each deliver a unique d
 
 ## Define your own responsive design rules
 
-Another benefit of layouts in Hype is the fact that they are switched by the runtime. The internal switching mechanism therefor can be overridden and tailored to your needs. This gives you the possibility to switch design on any other rule or data you can come up with or have access to via JavaScript. The Hype event needed to influence layout switching is called [HypeLayoutRequest](Hype-Events#hypelayoutrequest) and should return the desired layout name.
+Another benefit of layouts in Hype is the fact that they are switched by the runtime. The internal switching mechanism therefor can be overridden and tailored to your needs. This gives you the possibility to switch design on any other rule or data you can come up with or have access to via JavaScript. The Hype event needed to influence layout switching is called [HypeLayoutRequest](Hype-Events#hypelayoutrequest) and should return the desired layout name. To use device inforamtion or run one of the known CSS queries in JavaScript please look up [window.matchMedia](https://www.w3schools.com/jsref/met_win_matchmedia.asp).
 
 
 
