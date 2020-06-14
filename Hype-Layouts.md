@@ -8,7 +8,7 @@ Responsive design emerged when the web started showing up on smaller screen size
 
 ## Breakpoints
 
-<img align="right" width="400" height="auto" src="https://raw.githubusercontent.com/wiki/worldoptimizer/HypeCookBook/Hype-Layouts.assets/responsive.png">Hype uses document releated breakpoints and offers a varity of presets. Each new layout is valid and shown for any size from the breakpoint up to the next one or to infinity for the last breakpoint. Hence, a breakpoint set at 320 px would display the linked layout up to next layout size.
+<img align="right" width="400" height="auto" src="https://raw.githubusercontent.com/wiki/worldoptimizer/HypeCookBook/Hype-Layouts.assets/responsive.png">Hype uses document releated breakpoints and offers a varity of presets. Each new layout is valid and shown for any size from the breakpoint up to the next one or to infinity for the last breakpoint. The built in layouts are only a helper and set the Breakpoint Width. To find commonly used breakpoints maybe not listed in Hype's Apple centric list visit the following [article on w3schools.com](https://www.w3schools.com/howto/howto_css_media_query_breakpoints.asp) listing many more devices and associated typical device breakpoints.
 
 ## 
 
