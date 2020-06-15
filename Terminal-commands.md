@@ -84,7 +84,7 @@ In Hype 3.5 and prior, Hype used Apple’s GIF export instead of ImageMagick’s
 <sup>source: https://forums.tumult.com/t/problems-with-the-quality-of-gifs/16996/11</sup>
 
 
-Seeing arguments and capturing output from [[Exportscripts]]
+Seeing arguments and capturing output from [[Export Scripts]]
 --
 
 In the course of developing an Export Script, you may be curious to get better visibility into what is being passed to your Script, and the output that Hype sees. You can enable Hype to log via enabling this default:
