@@ -1,0 +1,35 @@
+
+
+![MotionPath](Hype-Motion-Paths.assets/MotionPath.gif)
+
+Motion paths in Hype can be created in Hype by combining the top and left position into a Motion Path function. This can be done by dragging on the preview of a regular preview of the two independet properties top and left. This is a dottet blue line on the stage and can be seen when the playhead is in the range of an animation and the element animated is selected on the stage. Once you drag an the blue dotted preview line it is converted into a Motion path making it a Bézier curve.
+
+
+
+## Motion as a function
+
+Once you convert the regular top and left property into a Motion Path these properties will be removed from the Hype interface for the element in question and replaced with a Motion Path property. This is the result of the properties top and left being the product of a function and calculated by Hype. The path you see on your screen is a so called "Bézier curve" and derives the values for your positional properties through math. The path you see on stage is a visual representation of said math function. Another takeawy form this conversion is that the easing function no longer applies to the properties top and left but to the time (t) progression of the Bézier curve.
+
+
+
+## Bézier curve
+
+<img src="Hype-Motion-Paths.assets/Bezier_quadratic_anim.gif" align="right">The Bézier curve [be'zje…] is a parametrically modeled curve.
+Bézier curves are often used in computer graphics because of their optical elegance and their relatively easy mathematical handling.
+
+Read more about [Bézier curves on Wikipedia]([https://en.wikipedia.org/wiki/B%C3%A9zier_curve](https://en.wikipedia.org/wiki/Bézier_curve))
+
+
+
+
+
+## Rotation follows motion path
+
+![Rotation-follows-motion-path](Hype-Motion-Paths.assets/Rotation-follows-motion-path.gif)
+
+Hype allows you to orient the element your animating along the path rotaion. This adds a very realistic touch to any animate element as it simulates forward looking agency. A thing to note, the rotation value of the element can be influenced independent of the automatic applied orientation twoard the path. Hence, you can use it to correct or additional rotation.
+
+
+
+
+
