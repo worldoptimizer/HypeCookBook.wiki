@@ -8,7 +8,7 @@ Motion paths in Hype can be created in Hype by combining the top and left positi
 
 ## Motion as a function
 
-Once you convert the regular top and left property into a Motion Path these properties will be removed from the Hype interface for the element in question and replaced with a Motion Path property. This is the result of the properties top and left being the product of a function and calculated by Hype. The path you see on your screen is a so called "Bézier curve" and derives the values for your positional properties through math. The path you see on stage is a visual representation of said math function. Another takeaway form this conversion is that the easing function no longer applies to the properties top and left but to the time (t) progression of the Bézier curve.
+Once you convert the regular top and left property into a Motion Path these properties will be removed from the Hype interface for the element in question and replaced with a Motion Path property. This is owed to the fact that going forward the properties top and left are the product of a function and depend on a Bézier curve calculated by Hype. The path you see on your screen is a so called "Bézier curve" and derives the values for your positional properties through math. The path you see on stage is a visual representation of said math function. Another takeaway form this conversion is that the easing function no longer applies to the properties top and left but to the time (t) progression of the Bézier curve.
 
 
 
