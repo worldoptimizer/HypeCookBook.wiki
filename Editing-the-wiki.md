@@ -6,7 +6,6 @@ There are several ways you can get involved:
 * If you have more than one suggestion or want to make recurring edits you can be added to edit the wiki
 * You can clone the wiki and send me merge request. These documents are maintained with the open-source distration free markdown application called [Typora](https://typora.io/)<sup>*</sup>. 
 
-<sup>*Please use relative paths on images and have them copied into the repository with `./${filename}.assets/` folder structure found in the Typora settings).</sup>
+Either way to contribute is much appreciated!
 
-Either way is much appreciated!
- 
+<sup>*Please use relative paths on images and have them copied into the repository with `./${filename}.assets/` folder structure found in the Typora settings). Images can be embedded using Markdown or the HTML image tag to align them left or right.</sup>
