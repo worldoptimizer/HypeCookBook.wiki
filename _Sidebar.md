@@ -5,6 +5,7 @@
 * [[Hype Functions]]
 * [[Hype Events]]
 * [[Hype Runtime]]
+* [[Hype Motion Paths]]
 
 ## Tips and Tricks ##
 
