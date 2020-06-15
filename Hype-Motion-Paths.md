@@ -12,7 +12,7 @@ Once you convert the regular top and left property into a Motion Path these prop
 
 
 
-## Bézier curve
+## Bézier curves
 
 <img src="Hype-Motion-Paths.assets/Bezier_cubic_anim.gif" align="right">The Bézier curve [be'zje…] is a parametrically modeled curve.
 Bézier curves are often used in computer graphics because of their optical elegance and their relatively easy mathematical handling.
