@@ -17,7 +17,7 @@ Once you convert the regular top and left property into a Motion Path these prop
 <img src="Hype-Motion-Paths.assets/Bezier_quadratic_anim.gif" align="right">The Bézier curve [be'zje…] is a parametrically modeled curve.
 Bézier curves are often used in computer graphics because of their optical elegance and their relatively easy mathematical handling.
 
-Read more about [Bézier curves on Wikipedia]([https://en.wikipedia.org/wiki/B%C3%A9zier_curve](https://en.wikipedia.org/wiki/Bézier_curve))
+Read more about [Bézier curves on Wikipedia](https://en.wikipedia.org/wiki/Bézier_curve)
 
 
 
