@@ -3,8 +3,8 @@ If you have some suggestion or want to add to the cookbook, ideas are very welco
 There are several ways you can get involved:
 
 * You can send me any suggestions or articles (preferably in Markdown) to contribute@hypecookbook.de
-* If you have more than one suggestion or want to make recurring edits you can be added to edit the wiki
-* You can clone the wiki and send me merge request. These documents are maintained with the open-source distration free markdown application called [Typora](https://typora.io/)<sup>1</sup>. 
+* If you have more than one suggestion or want to make recurring edits you can be added as a user allowed to edit the wiki and accept merge requests
+* You can clone the wiki and send me a merge request. These documents are maintained with the open-source distration free markdown application called [Typora](https://typora.io/)<sup>1</sup>. 
 
 Either way to contribute is much appreciated!
 
