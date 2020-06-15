@@ -8,4 +8,7 @@ There are several ways you can get involved:
 
 Either way to contribute is much appreciated!
 
+---
+
+
 <sup>*Please use relative paths on images and have them copied into the repository with `./${filename}.assets/` folder structure found in the Typora settings). Images can be embedded using Markdown or the HTML image tag to align them left or right.</sup>
