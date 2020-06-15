@@ -17,7 +17,7 @@ Once you convert the regular top and left property into a Motion Path these prop
 <img src="Hype-Motion-Paths.assets/Bezier_cubic_anim.gif" align="right">The Bézier curve [be'zje…] is a parametrically modeled curve.
 Bézier curves are often used in computer graphics because of their optical elegance and their relatively easy mathematical handling.
 
-P<sub>1</sub> and P<sub>2</sub> would be the Bézier handles (smooth anchor points, intermediate points) and P<sub>0</sub> and P<sub>3</sub> the anchor points (control points) of your path. Read more about [Bézier curves on Wikipedia](https://en.wikipedia.org/wiki/Bézier_curve)
+P<sub>1</sub> and P<sub>2</sub> would be the Bézier handles (smooth anchor points, intermediate points) and P<sub>0</sub> and P<sub>3</sub> the anchor points (control points) of your path. To learn more about these very popular curves, the history and math behind them and about mathematician Pierre Bézier read the article about [Bézier curves on Wikipedia](https://en.wikipedia.org/wiki/Bézier_curve).
 
 
 
