@@ -14,8 +14,10 @@ Once you convert the regular top and left property into a Motion Path these prop
 
 ## Bézier curve
 
-<img src="Hype-Motion-Paths.assets/Bezier_quadratic_anim.gif" align="right">The Bézier curve [be'zje…] is a parametrically modeled curve.
+<img src="Hype-Motion-Paths.assets/Bezier_cubic_anim.gif" align="right">The Bézier curve [be'zje…] is a parametrically modeled curve.
 Bézier curves are often used in computer graphics because of their optical elegance and their relatively easy mathematical handling.
+
+P<sub>1</sub> and P<sub>2</sub> would be the controlpoints in Hype and P<sub>0</sub> and P<sub>3</sub> the vertices of your path.
 
 Read more about [Bézier curves on Wikipedia](https://en.wikipedia.org/wiki/Bézier_curve)
 
