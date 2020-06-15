@@ -10,13 +10,13 @@ But Hype introduced external code editing in version 4.x and allows you to use y
 
 ## Edit Head HTML with your favorite text editor
 
-<img src="External-editors.assets/edit-in-head.gif" align="right" width="300" height="auto"> Using external editors is also possible for Head HTML in Hype. This feature isn't much advertised and a little hidden. The button to edit Head HTML can be option clicked (right clicked) and then shows the same dropdown to choose your text editor of choice. If you use an external editor on head HTMl you can profit of many plugins and code completion for HTML, JavaScript and CSS.
+<img src="External-editors.assets/edit-in-head.gif" align="right" width="300" height="auto"> Using external editors is also possible for Head HTML in Hype. This feature isn't much advertised and a little hidden. The button to edit Head HTML can be option clicked (right clicked) and then shows the same dropdown to choose your text editor of choice. If you use an external editor on head HTML you can profit of many plugins and code completion for HTML, JavaScript and CSS.
 
 ## Code completion for Visual Studio Code
 
-![vs-code-bundle-preview](External-editors.assets/vs-code-bundle-preview.gif)
-
 For the later Tumult even offers a code completion bundle for API calls. The bundle can be found on Visual Studio Marketplace:
+
+![vs-code-bundle-preview](External-editors.assets/vs-code-bundle-preview.gif)
 
 https://marketplace.visualstudio.com/items?itemName=tumult.tumult-hype-snippets
 
