@@ -14,7 +14,7 @@ But Hype introduced external code editing in version 4.x and allows you to use y
 
 ## Code completion for Visual Studio Code
 
-For the later Tumult even offers a code completion bundle for API calls. The bundle can be found on Visual Studio Marketplace and is called Tumult Hype Snippets:
+For the later Tumult even offers a code completion bundle for API calls. The bundle can be found on Visual Studio Marketplace and is called **Tumult Hype Snippets**:
 
 ![vs-code-bundle-preview](External-editors.assets/vs-code-bundle-preview.gif)
 
