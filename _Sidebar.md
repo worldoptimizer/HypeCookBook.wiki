@@ -17,6 +17,6 @@
 
 ## Unsupported Features ##
 * [[Terminal Commands]]
-* [[Undocumented terminal commands]]
+* [[Undocumented Terminal Commands]]
 * [[Hype IDE Inspector]]
 
