@@ -2,7 +2,7 @@
 
 ![MotionPath](Hype-Motion-Paths.assets/MotionPath.gif)
 
-Motion paths in Hype can be created in Hype by combining the top and left position into a Motion Path function. This can be done by dragging on the regular preview of the two independent properties top and left on stage. The path is represented as a dotted blue line on the stage and can be seen when the play head is in the range of an animation and the element animated is selected on the stage. Once you drag on the blue dotted preview line it is converted into a Motion path making it a Bézier curve. Alternatively, you can convert an animation into a Motion path by click the little icon besides the properties in the property display on the timeline. As a side note, the dots in the line are a preview of the easing function progression. 
+Motion paths in Hype can be created in Hype by combining the top and left position into a Motion Path function. The path is represented as a dotted blue line on the stage and can be seen when the play head is in the range of an animation and the element animated is selected on the stage. Converting a regular animation into a Motion path can be done by dragging on the regular preview of the two independent properties top and left.  Once you drag on the blue dotted preview line, it is converted into a Motion path making it a Bézier curve used to animate your element. Alternatively, you can convert an animation into a Motion path by click the little icon besides the properties in the property display on the timeline. As a side note, the dots in the line are a preview of the easing function progression. 
 
 
 
