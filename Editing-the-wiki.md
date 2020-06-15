@@ -11,4 +11,4 @@ Either way to contribute is much appreciated!
 ---
 
 
-<sup>1) Please use relative paths on images and copy them into the repository with the `./${filename}.assets/` folder structure found in the Typora settings. Images can be embedded using Markdown or using the HTML image tag with the align attribute set to left or right and the width to allow a simple text flow around the image.</sup>
+<sup>1) Please use relative paths on images and copy them into the repository with the `./${filename}.assets/` folder structure found in the Typora settings. Images can be embedded using Markdown **or** using the HTML image tag with the align attribute set to left or right and the width attribute to a sensible value to allow a text flow around the image.</sup>
