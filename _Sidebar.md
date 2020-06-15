@@ -13,6 +13,7 @@
 * [[Including external files and Hype Extensions]]
 * [[Fetching hypeDocument from within a rectangle|getHypeDocument]]
 * [[Extend the functionality of Hype with Python|Export Scripts]]
+* [[Using external editors|External Editors]]
 
 
 ## Unsupported Features ##
