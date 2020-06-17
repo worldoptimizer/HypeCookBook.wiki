@@ -31,7 +31,7 @@ This book isn't about onboarding or first steps but rather about tips & tricks, 
 1. Icon for a scene with multiple [[layouts|Hype Layouts]]
 2. Layout panel with different layout stages associated to the selected scene
 3. Rectangle element (```<div>```) currently being animated
-4.  [[Motion path|Hype Motion Path]] animation using a Bézier curve for the selected element
+4.  [[Motion path|Hype Motion Paths]] animation using a [[Bézier curve|Hype-Motion-Paths#bézier-curves]] for the selected element
 5. Activated record button that enables automatic creation of key frames
 6. Play head indicating the position in the timeline
 7. Animation for the element called "Rectangle"
@@ -39,6 +39,6 @@ This book isn't about onboarding or first steps but rather about tips & tricks, 
 9. "Tween" indicating that between two key frames a value change occurs
 10. Easing functions dropdown showing the ease "Ease In Out". The dropdown allows to choose an easing function and additionally to create custom easing functions based on a Bézier curve or on a math function
 11. List of default properties and the ones that are being animated. Properties can be toggled off and on individually or in default groups with this small down arrow attached to the panel
-12. Expanded resource panel with a type drowpdown filter and a search function
-13. Icon of a image resource with unassigned retina fallback slot
+12. Expanded resource panel with a type dropdown filter and a search function
+13. Icon of an image resource with unassigned retina fallback slot
 14. Options for the selected resource and a dropdown for external editors associated with the resource type by the operating system
