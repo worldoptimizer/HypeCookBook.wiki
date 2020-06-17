@@ -3,7 +3,7 @@
 :file: HypeDocs
 
 
-
+include::Playground.adoc
 
 These are the docs for
 {file} {version}
