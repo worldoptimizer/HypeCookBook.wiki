@@ -1,0 +1,9 @@
+= Title of the document: This is the subtitle
+:version: 1.01
+:file: HypeDocs
+
+
+
+
+These are the docs for
+{file} {version}
