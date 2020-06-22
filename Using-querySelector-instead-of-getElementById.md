@@ -52,7 +52,7 @@ searchResultElm.forEach(function(currentElm, index){
 });
 ```
 
-There is a compability sidenote, **NodeList.forEach** is not supported on older IE browsers. There is a [polyfill](https://developer.mozilla.org/en-US/docs/Web/API/NodeList/forEach#Polyfill), but if you don't want to use a Polyfill to support these browsers you can use a traditional loop:
+There is a compatibility sidenote, **NodeList.forEach** is not supported on older IE browsers. There is a [polyfill](https://developer.mozilla.org/en-US/docs/Web/API/NodeList/forEach#Polyfill), but if you don't want to use a Polyfill to support these browsers you can use a traditional loop:
 
 ```javascript
 var hypeSceneElm = document.getElementById(hypeDocument.currentSceneId());
@@ -72,7 +72,6 @@ for (var index=0; index<searchResultElm.length; index++) {
 }
 ```
 
-<<<<<<< HEAD
 Useful selectors
 ---
 Inside a Hype Event or a Hype Function you can get the current scene element by using the `getElementById` with the scene id using the following code:
@@ -85,8 +84,7 @@ Using the `sceneElm` limits your searches with `querySelector` and `querySelecto
 ```
 sceneElm.querySelectorAll('.HYPE_element');
 ```
-=======
->>>>>>> 08087b0ccbc3ffa293d9c9fc582a7420239a388d
+ 
 
 
 Further reads
