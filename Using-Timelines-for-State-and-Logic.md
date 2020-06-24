@@ -16,9 +16,9 @@ First of let us address the elephant in the room. There is a portion of people t
 
 This simple setup will do the following:
 
-* Click on the button continues the timeline `toggle play` and then the [[Timeline Action]] **pauses** `Main timeline` and `toggle play`
+* Click on the *button* continues the timeline `toggle play` and then the [[Timeline Action]] **pauses** `Main timeline` and `toggle play`
 * The next click on the button again continues the timeline `toggle play` and then the [[Timeline Action]] **continues** `Main timeline` and pauses`toggle play` again
-* … start over*
+* … starts over
 
 This leads to a state change of the `Main timeline` alternating from **pauses** to **continues** and loops through these two states every time you click the button.
 
