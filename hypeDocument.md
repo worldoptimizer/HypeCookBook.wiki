@@ -38,14 +38,16 @@ The benefit is obviously the local nature of your variables and the ease of use 
 
 ## Modifying hypeDocument directly
 
-The discussion remaining is around `customData`as the previous example also works even when adding your variable to hypeDocument directly:
+If you are asking yourself why there is a `customData` and what happens if you add your variables directly to hypeDocument your rightfully asking such questions. The previous example would also works even when adding your variable to hypeDocument directly as hypeDocument is nothing more then an JavaScript object. Here is the same example spelled out without using the customData object:
 
 ```javascript
-hypeDocument.hello = world
+hypeDocument.hello = 'world';
 if (hypeDocument.hello == 'world'){
   alert('hello world');
 }
 ```
+
+This leads to a discussion on what, why and when to follow or break convention. First let us examine the official recommendation and then I'll add my personal take to it.
 
 **Official recommendation:** There is nothing preventing you from doing it and saving yourself some typing but Tumult fears you could be overwriting sanctioned API references or create a namespace conflict in the future. Hence, Tumult added an official predefined object in hypeDocument to reap the benefits of adding local and custom data while keeping people (specially beginner) from the risks and pitfalls.
 
