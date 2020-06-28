@@ -1,4 +1,20 @@
-hypeDocument is the variable name of the Hype API for your document. It is a document specific JavaScript object created on rendering of your Hype document and contains public facing function references from the [[Hype Runtime]].
+hypeDocument is the variable name of the Hype API for your document. It is a document specific JavaScript object created while rendering your Hype document and contains the public facing function references from the [[Hype Runtime]]  know as the [[Hype API]].
+
+## Accessing the Hype API through hypeDocument
+
+The first reasn for the existence of the `hypeDocument` variable is to offer access to functionality provided by the Hype Runtime using JavaScript. This offers advanced ways to implement logic,  run animations and change properties of elements in your scenes and layouts. Unfortuanatly the API is in many regards less powerful then the IDE as it only offers access a subset of properties and functions. A full list API functions can be found on the Tumult homepage and in the [[Hype API]]. One example to illustrate usage would be a timeline action that only pauses a timeline if triggered while running forward:
+
+```javascript
+// element - DOMHTMLElement that triggered this function being called
+// event - event that triggered this function being called
+function pauseIfPlayingForward(hypeDocument, element, event) {
+	if ( hypeDocument.currentDirectionForTimelineNamed(event.timelineName) == hypeDocument.kDirectionForward) {
+		hypeDocument.pauseTimelineNamed(event.timelineName);
+	}
+}
+```
+
+
 
 ## Adding custom data to your hypeDocument
 
@@ -54,4 +70,6 @@ var hypeDocument = Object.values(HYPE.documents)[0];
 ## Related topics
 
 * There is a helper function called [[getHypeDocument]]
+* The [official API documentation](https://tumult.com/hype/documentation/#api-functions)
+* The [direction pause timlineaction](https://forums.tumult.com/t/directional-pause-timelineaction-helper/16949?u=maxzieb) helper used in this article on the forum
 
