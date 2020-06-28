@@ -32,6 +32,8 @@ When interactivity turns into scripting these topics will get you started:
 
 [Hype Function Signature](Hype-Functions#hype-function-signature)
 
+* [[hypeDocument]], [element](Hype-Functions#element) and [event](Hype-Functions#event) 
+
 ***
 
 
