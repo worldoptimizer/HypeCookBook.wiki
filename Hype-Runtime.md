@@ -10,7 +10,7 @@ One thing to watch out for is the Hype Runtime version. As you deploy multiple H
 
 * You deployed two Hype documents. Initially, they have the same runtime version as they are created with the same Hype runtime dependency. Hence, after Hype loads the runtime the by request of the first Hype document the second Hype document finds the runtime already in memory (or at least in the process of loading) and doesn't request it again.
 * After a half a year you need to update one of the Hype documents and re-deploy it to your web host.
-* Now Hype request the old and the newer runtime. As they are not the same they are each loaded when checking if they are already loaded.
+* Now Hype request the old and the newer runtime. As they are not the version each need runtime version is as a seperate request.
 
 The solution would be to export all Hype documents when you update your project or disregard the additional requests and weight this puts on your page load. This "problem" can be disregarded if you only have a single Hype document on your page but gets worse if there are even more than two Hype documents, and they are updated individually over long time periods.
 
