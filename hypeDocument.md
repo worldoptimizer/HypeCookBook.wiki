@@ -36,7 +36,7 @@ if (hypeDocument.customData.hello == 'world'){
 
 The benefit is obviously the local nature of your variables and the ease of use managing them in a single location (object). 
 
-## Adding and modifying hypeDocumet itself
+## Modifying hypeDocument directly
 
 The discussion remaining is around `customData`as the previous example also works even when adding your variable to hypeDocument directly:
 
