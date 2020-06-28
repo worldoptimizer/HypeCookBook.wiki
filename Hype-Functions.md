@@ -36,7 +36,7 @@ Hype Function Signature
 Each function has a fixed function signature consisting of the following parameters `hypeDocument`, `element` and `event`. The parameters `element` and `event` are context dependent, meaning the content changes according to the location the function was trigger from.
 
 ### hypeDocument 
-The content of `hypeDocument` is always the current [[Hype Document API]].
+The content of `hypeDocument` is always the current [[Hype Document API]]. 
 
 ### element
 The content of `element` is context depended and contains …
@@ -46,4 +46,13 @@ The content of `element` is context depended and contains …
 
 ### event
 Contains in many cases context relevant information but at least always a `name` containing the [[Hype Event|Hype Events]] the Hype Function was called in.
+
+
+
+## Related topics
+
+* Read more about [[hypeDocument]] and how to fetch it.
+  * Use the helper function [[getHypeDocument]] to fetch hypeDocument from within a Hype rectangle or on events declared as an HTML attribute.
+
+
 

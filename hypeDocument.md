@@ -51,7 +51,7 @@ var hypeDocument = Object.values(HYPE.documents)[0];
 
 
 
-## Related topics and forum articles
+## Related topics
 
 * There is a helper function called [[getHypeDocument]]
 
