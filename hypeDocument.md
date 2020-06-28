@@ -18,7 +18,7 @@ function pauseIfPlayingForward(hypeDocument, element, event) {
 
 ## Adding custom data to your hypeDocument
 
-Any [[Hype Function]] has hypeDocument in the function signature and is called with it. So, it becomes convenient to use it for custom data (hypeDocument.customData) and local variables.
+Any [[Hype Function|Hype Functions]] has hypeDocument in the function signature and is called with it. So, it becomes convenient to use it for custom data (hypeDocument.customData) and local variables.
 
 For example, you could define the variable `hello` in customData:
 
