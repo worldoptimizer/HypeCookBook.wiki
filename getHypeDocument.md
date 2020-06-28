@@ -4,7 +4,7 @@ I often read about people that need the `hypeDocument` context while adding code
 ## Installation
 
 This snippet allows you to get the context anytime. **Just add it to your Head-HTML.** If you can't put this in your Head-HTML or need it contained in Hype put it in an init function (without the script tags) that runs on scene load. And third option would be an enabler … meaning stick into a persistent symbol.
-```
+```javascript
 <script>
 /**
 * getHypeDocument 1.1
@@ -27,7 +27,7 @@ function getHypeDocument(e){
 And then you can execute any of the following in your DIV that live inside of your Hype-file (just examples)…
 
 **Example in a script block**
-```
+```javascript
 <script>
 
 // get the hypeDocument
@@ -42,16 +42,16 @@ console.log(hypeDocument)
 (_On links it currently needs **this** as a parameter_)
 
 Echo hypeDocument to console:
-```
+```javascript
 <a onclick="console.log(getHypeDocument(this))">log hypeDocument</a>
 ```
 
 A more useful case: Start a timeline
-```
+```javascript
 <a onclick="getHypeDocument(this).startTimelineNamed('test')">start test</a>
 ```
 
-### Versionhistory
+### Version history
 
 `1.0 Initial release under MIT-license`  
 `1.1 Removed recursion and simplified code`  
