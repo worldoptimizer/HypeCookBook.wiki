@@ -1,6 +1,6 @@
 ![TimelineTrain](Using-Timelines-for-State-and-Logic.assets/TimelineTrain.jpg)
 
-First of let us address the elephant in the room. There is a portion of people that really dislike programming or at least the look of code. I even would say that Hype has many users that are using the tool to avoid dealing with code and would like to do everything visually. Hype is built on a runtime and abstracts away much of the need to learn code or offers the [[Action Stack]] to use the runtime easily. Eventually learning code is the best way of using logic and JavaScript is pretty beginner-friendly. That said, there are times only a simple logic needs to be employed and before going full on JavaScript the animation engine in Hype actually offers ways to mange these use cases …
+First of let us address the elephant in the room. There is a portion of people that really dislike programming or at least the look of code. I even would say that Hype has many users that are using the tool to avoid dealing with code and would like to do everything visually. Hype is built on a runtime and abstracts away much of the need to learn code or offers the [[Action Stack]] to use the parts of the runtime through stackable form inputs. Eventually learning code is the best way of using logic in Hype and JavaScript is actually pretty beginner-friendly. That said, there are times only simple logic is needed and before going full on JavaScript the animation engine in Hype actually offers ways to mange these use cases …
 
 
 
@@ -16,8 +16,8 @@ First of let us address the elephant in the room. There is a portion of people t
 
 This simple setup will do the following:
 
-* Click on the *button* continues the timeline `toggle play` and then the [[Timeline Action]] **pauses** `Main timeline` and `toggle play`
-* The next click on the button again continues the timeline `toggle play` and then the [[Timeline Action]] **continues** `Main timeline` and pauses`toggle play` again
+* **The first click** on the *button* continues the timeline `toggle play` and then the [[Timeline Action]] **pauses** the `Main timeline` and `toggle play`
+* **The second click** on the button again continues the timeline `toggle play` and then the [[Timeline Action]] **continues** `Main timeline` and pauses`toggle play` again
 * … starts over
 
 This leads to a state change of the `Main timeline` alternating from **pauses** to **continues** and loops through these two states every time you click the button.
