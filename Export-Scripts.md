@@ -15,13 +15,12 @@ Be aware, macOS has restrictions on the length of log messages. Hence, long log 
 When using the console.app you can search for `Hype4` to find related entries. A click on the entry shows the recorded text from the log. Be aware, macOS has restrictions on the length of log messages. Hence, long log entries might get truncated.
 
 ### Using stdout and running the Hype app from terminal
-> The output also goes to stdout, so you can just run the Hype binary from Terminal: `/Applications/Hype4.app/Contents/MacOS/Hype4`
 
-Thanks to the hint from Jonathan<sup>1.</sup>, this is now my favorite method for debug export scripts. 
+Thanks to a hint from Jonathan<sup>1.</sup>, this is now my favorite method for debug export scripts. 
 
 `/Applications/Hype4.app/Contents/MacOS/Hype4`
 
-While writing an export script the above command starts the app from the command line while capturing all the output including the full error messages while running export scripts. This includes long messages from Python. 
+While writing an export script the above command starts the app from the command line while capturing all the output (stdout) including the full error messages while running export scripts. This includes long messages from Python. 
 
 ---
 
