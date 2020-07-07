@@ -9,6 +9,7 @@
 
 ## Tips and Tricks ##
 
+* [[Quick iterations as the secret to progress]]
 * [[Using querySelector|Using querySelector instead of getElementById]]
 * [[Including external files and Hype Extensions]]
 * [[Fetching hypeDocument from within a rectangle|getHypeDocument]]
