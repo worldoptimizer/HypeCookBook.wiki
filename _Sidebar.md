@@ -15,7 +15,7 @@
 * [[Fetching hypeDocument from within a rectangle|getHypeDocument]]
 * [[Extend the functionality of Hype with Python|Export Scripts]]
 * [[Using external editors|External Editors]]
-
+* [[Embedding Hype documents into third-party services]]
 
 ## Unsupported Features ##
 * [[Terminal Commands]]
