@@ -1,4 +1,4 @@
-## Embed Hype in Webflow
+## Embed Hype in Webflow 
 There is a tutorial Daniel from Tumult on [embedding Hype documents into webflow](https://forums.tumult.com/t/embedding-your-html5-animation-in-webflow/18913) on the forum.
 
 <sup>source: https://forums.tumult.com/t/embedding-your-html5-animation-in-webflow/18913</sub>
