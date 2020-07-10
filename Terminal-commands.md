@@ -67,10 +67,10 @@ This terminal option enables the use of unminified versions of the [[Hype Runtim
 
 <sup>https://forums.tumult.com/t/i-need-the-non-minified-version-of-the-code/14222/6?u=maxzieb</sup>
 
-Export largest scene first
+Export the largest scene first
 ---
 
-Since the introduction of posters the HTML outputted has the smalles scene size written to the DIV container. Even though the Hype document resets that the moment it gets rendered this might create a layout "jump" for the surrounding elements if your not using the "mobil-first" approach. The setting can be reversed to use the largest scene dimensions while loading.
+Since the introduction of posters the HTML outputted has the smallest scene size written to the DIV container. Even though the Hype document resets that the moment it gets rendered this might create a layout "jump" for the surrounding elements if you're not using the "mobile first" approach. The setting can be reversed to use the largest scene dimensions while loading.
 
 **Enable**  
 `defaults write com.tumult.Hype4 exportLargestSceneAsFirst -bool YES`
