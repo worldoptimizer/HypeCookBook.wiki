@@ -2,7 +2,21 @@
 
 First of let us address the elephant in the room. There is a portion of people that really dislike programming or at least the look of code. I even would say that Hype has many users that are using the tool to avoid dealing with code and would like to do everything visually. Hype is built on a runtime and abstracts away much of the need to learn code or offers the [[Action Stack]] to use the parts of the runtime through stackable form inputs. Eventually, learning code is the best way of using logic in Hype and JavaScript is actually pretty beginner-friendly. That said, there are times only simple logic is needed and before going full on JavaScript the animation engine in Hype actually offers ways to mange these use cases …
 
+## Preface
 
+Before reading this article one should understand the use of timelines as a value change over time. The computatinal aspect additionally allows to allow the user to only define key frames instead of every single value over time. The intermediate values are then calculated. This said, for state, progress and process managment one usually only needs hard so called hold key frames or uses a hard binary choice rather then approaches of fuzzy logic.
+
+The other important precursor and Hype specific distinction is the difference between relative and absolute timelines. The latter is usually understud by all user right away. Leaving us with realtive timelines and as timelines virtually similiar to absolute timelines with the diffrence of the first key frame being an input value of the current value of an element instead of an user defined value. For more on the topic read about [[the difference between relative and ansolute timelines]].
+
+## Using timelines to change inner HTML
+
+Apart from the obvious examples of transform and appearance values changing the most effective demonstration of state change is modifying the inner HTML property using Hype. Consider this simple and quick example of an counter:
+
+* Place a rectangle on stage and edit its content to contain the number "1"
+* Hit record and move the playhead to the next full second and edit the number to display next higher number ("2", "3", "4"…). Repeat the step a couple of times until you reach the ten seconds
+* Preview your Hype document and you just created a count down
+* If you place this value change in its own timeline it can be triggered when ever needed and it will be independend of the main timeline
+* The countdown could trigger a scene change as its final action and hence becomes a state/progress display (time) and process managment utility (end of game etc.)
 
 ## Using timelines for function state, progress and process management. 
 
@@ -30,20 +44,49 @@ I hope this illustrates how easy it is to create a simple state using the time p
 
 ## Using conditional logic with go to time in timeline
 
-Draft
+First let us adress the elephant in the room. Hype still lacks named anchors on the timelines and even though often requested by users Tumult has refrained from implementing them until now. 
 
-* Using timeline jumps for conditional logic
+You can obviously use jumps and play direction on timelines to accomplish some neat effects and state choices. The easiest one is are switches:
+
+* Create an a switch (dott on background)
+* Create a new timeline to animate the switch from the on to the off position
+* On the timeline add a pause  timeline action just when the button has reached it's off position (end of animation)
+* The clue is to add another timeline action just after that continuing the timeline in reverse direction AFTER jumping before the pause
+* Now add a click action to the switch that plays the timeline forward when pressed (continue timeline!)
+
+You just created a switch that will play to nearly its end and when clicked again continues to the final timeline action to then jump over the previos pause and continue again to the beginning to the animation while playing in reverse. Hence, you now have a switch without using any code what so ever.
+
+
+
+```sequence
+
+Alice->Bob: Hello Bob, how are you?
+Note right of Bob: Bob thinks
+Bob-->Alice: I am good thanks!
+
+```
 
 ## Using more advanced logic with trigger custom behavior
 
-If you add some JavaScript or a minimal extension like Hype Command Pipeline you can even achieve advanced logic …
+If you add some JavaScript or a minimal extension like Hype Command Pipeline you can even achieve advanced logic. That said, JavaScript gives you alot of possiblities of state management without even emplying any timelines but it can be used in very simple ways to enhance timeline actions to become intelligent. One example to illustrate usage would be a timeline action that only pauses a timeline if triggered while running forward:
 
-Draft
+```javascript
+// element - DOMHTMLElement that triggered this function being called
+// event - event that triggered this function being called
+function pauseIfPlayingForward(hypeDocument, element, event) {
+	if ( hypeDocument.currentDirectionForTimelineNamed(event.timelineName) == hypeDocument.kDirectionForward) {
+		hypeDocument.pauseTimelineNamed(event.timelineName);
+	}
+}
+```
 
-* Using regular custom behavior for state switching
-* Using Hype Command Pipeline for more advanced logic switching
+So, going back to the switch example from the previous paragraph the jump can be avoided using this little snippet on as timeline action calling the above JavaScript. As this code would only stop playing if the timeline is playing forward any subsequent timeline action that continues the timeline in revese would play through until the beginning without being pause. This illustrates how code can benefit timeline driven state managment and for example makes the creation of switches even easier.
 
 
+
+## Using JavaScript for state in the innerHTML property
+
+If you use the pen tool to edit the content you can insert JavaScript and direct HTML snippets into the timeline property innerHTML. This has been used to some advantag in the forum but has some downsides. First it is executed in the window level and hence doesn't "know" about the Hype document it is currently executing. Secondly, any value interpolation (ease, tween) will be set on every frame even though it seams like a sudden change in the timeline. So, beaware that animation fires the code multiple times and that fact can lead to some confusion (or benefit depending on your insight into it). I have used this technic in experimentation but mostly refrain from using it in production in favor of more established patterns like Mutation Observer or Animation Frames.
 
 ## Switching to JavaScript
 
