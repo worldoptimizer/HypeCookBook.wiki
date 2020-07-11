@@ -6,7 +6,7 @@ First of let us address the elephant in the room. There is a portion of people t
 
 Before reading this article one should understand the use of timelines as a value change over time. The computational aspect additionally allows animators to only define key frames instead of every single value and let the computer determine intermediary steps. This said, for state, progress and process management one usually only needs hard so-called hold key frames and uses binary choice rather than approaches of fuzzy logic.
 
-The other important precursor and Hype specific distinction is the difference between relative and absolute timelines. The latter is usually understud by all user right away. For more on the topic read about [[The difference between relative and absolute timelines]].
+The other important precursor and Hype specific distinction is the difference between relative and absolute timelines. The latter is usually understud by all user right away. For more on the topic read about [[the difference between relative and absolute timelines]].
 
 ## Using timelines to change inner HTML
 
