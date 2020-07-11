@@ -46,17 +46,19 @@ I hope this illustrates how easy it is to create a simple state using the time p
 
 First let us adress the elephant in the room. Hype still lacks named anchors on the timelines and even though often requested by users Tumult has refrained from implementing them until now. 
 
-You can obviously use jumps and play direction on timelines to accomplish some neat effects and state choices. The easiest one is are switches:
+![Timeline-State-001](Using-Timelines-for-State-and-Logic.assets/Timeline-State-001.jpg)
 
-* Create an a switch (dott on background)
-* Create a new timeline to animate the switch from the on to the off position
-* On the timeline add a pause  timeline action just when the button has reached it's off position (end of animation)
-* The clue is to add another timeline action just after that continuing the timeline in reverse direction AFTER jumping before the pause
-* Now add a click action to the switch that plays the timeline forward when pressed (continue timeline!)
+You can obviously use jumps and play direction on timelines to accomplish some neat effects and state choices. The easiest one is are switches. After creating a switch (maybe a dott on background) you would create a "Switch Timeline" for it and animate the switch from the on to the off position (dott moving from left to right). Then let us follow the above timeline setup:
+
+1. Every click on the switch element continues the timeline "Switch Timeline". 
+2. The playback is then paused when it has reached it's off position at something like 00:04,02 shortly AFTER the fourth second on the timeline using [[Pause Timeline|Timeline Actions]] 
+3. The next click on the switch element continues the timeline "Switch Timeline" and then reaches the final [[Timeline Action|Timeline Actions]] that triggers a [[Go to Time in Timeline]] jumping back  00:04,00 and then [[Continue Timeline|Timeline Actions]] playing the "Switch Timeline" in reverse until it automaticly stops again on the first frame.
 
 You just created a switch that will play to nearly its end and when clicked again continues to the final timeline action to then jump over the previos pause and continue again to the beginning to the animation while playing in reverse. Hence, you now have a switch without using any code what so ever.
 
-## Using more advanced logic with trigger custom behavior
+
+
+## Using more advanced logic with JavaScript
 
 If you add some JavaScript or a minimal extension like Hype Command Pipeline you can even achieve advanced logic. That said, JavaScript gives you alot of possiblities of state management without even emplying any timelines but it can be used in very simple ways to enhance timeline actions to become intelligent. One example to illustrate usage would be a timeline action that only pauses a timeline if triggered while running forward:
 
@@ -72,7 +74,12 @@ function pauseIfPlayingForward(hypeDocument, element, event) {
 
 So, going back to the switch example from the previous paragraph the jump can be avoided using this little snippet on as timeline action calling the above JavaScript. As this code would only stop playing if the timeline is playing forward any subsequent timeline action that continues the timeline in revese would play through until the beginning without being pause. This illustrates how code can benefit timeline driven state managment and for example makes the creation of switches even easier.
 
+![Timeline-State-002](Using-Timelines-for-State-and-Logic.assets/Timeline-State-002.jpg)
 
+Steps happening when using the above JavaScript snippet:
+
+1. On every click on the switch the "Switch Timeline" is continued. At second 00:04,00 the timeline is paused through the above [[Timeline Action|Timeline Actions]] calling the JavaScript function `pauseIfPlayingForward`
+2. If the user clicks on the switch again the "Switch Timeline" continues as setup in (1) an encounters the second timline action playing the timeline in reverse. This time it wont stop because the timline is only stopped when playing forward
 
 ## Using JavaScript for state in the innerHTML property
 
