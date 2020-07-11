@@ -83,7 +83,7 @@ Steps happening when using the above JavaScript snippet:
 1. On every click on the switch the "Switch Timeline" is continued. At second 00:04,00 the timeline is paused through the above [[Timeline Action|Timeline Actions]] calling the JavaScript function `pauseIfPlayingForward`.
 2. If the user clicks on the switch again the "Switch Timeline" continues as setup in (1) an encounters the second timeline action playing the timeline backwards. This time it won't stop because the timeline is only stopped when playing forward.
 
-This example illustrates how JavaScript can be used to create reusable [[Timeline Actions]] helper to create and manage state in timelines.
+This example illustrates how JavaScript can be used to create reusable [[Timeline Actions]] helper to create and manage state in timelines. In case of the switch example and comparing it to the previous approach this shows how to avoid a specific time and resulting jump point and making the timeline-based switch concept generic.
 
 ## Using the innerHTML property with JavaScript
 
