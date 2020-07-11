@@ -48,7 +48,7 @@ First let us address the elephant in the room. Hype still lacks named anchors on
 
 ![Timeline-State-001](Using-Timelines-for-State-and-Logic.assets/Timeline-State-001.jpg)
 
-You can obviously use jumps and play direction on timelines to accomplish some neat effects and state choices. The easiest one is are switches. After creating a switch (maybe a dot on a pill shaped background) you would create a "Switch Timeline" for it and animate the switch from the on to the off position (dot moving from left to right). Then let us follow the above timeline setup:
+You can obviously use jumps and play direction on timelines to accomplish some neat effects and state choices. The easiest ones are switches. After creating a switch (maybe a dot on a pill shaped background) you would create a "Switch Timeline" for it and animate the switch from the on to the off position (dot moving from left to right). Then let us follow the above timeline setup:
 
 1. Every click on the switch element continues the timeline "Switch Timeline". 
 2. The playback is then paused when it has reached its off position at something like 00:04,02 shortly AFTER the fourth second on the timeline using [[Pause Timeline|Timeline Actions]] 
