@@ -17,3 +17,8 @@ PubCoder is a popular and commercial publishing tool for interactive content (eb
 There is an extension to Hype that allows using Hype inside of Twine with the Sugarcube story format called [Hype TwineStage](https://forums.tumult.com/t/hype-twinestage-twine-hype-extension/12826?u=maxzieb). The extension allows embedding Hype documents into passages and position them on screen. There is also a bridge to access the Hype API from within the passage.
 
 <sup>source: https://forums.tumult.com/t/hype-twinestage-twine-hype-extension/12826?u=maxzieb</sub>
+
+## Further guides 
+There is a vast collection of [guides that can be found on the Forum](https://forums.tumult.com/t/exporting-faq-guides-for-exporting-to-websites-apps-content-management-systems-and-more/799) and is maintained by Daniel from Tumult.
+
+<sup>source: https://forums.tumult.com/t/exporting-faq-guides-for-exporting-to-websites-apps-content-management-systems-and-more/799</sub>
