@@ -19,6 +19,6 @@ There is an extension to Hype that allows using Hype inside of Twine with the Su
 <sup>source: https://forums.tumult.com/t/hype-twinestage-twine-hype-extension/12826?u=maxzieb</sub>
 
 ## Further guides 
-There is a vast collection of [guides that can be found on the Forum](https://forums.tumult.com/t/exporting-faq-guides-for-exporting-to-websites-apps-content-management-systems-and-more/799) and is maintained by Daniel from Tumult.
+There is a vast collection of [guides that can be found on the Forum](https://forums.tumult.com/t/exporting-faq-guides-for-exporting-to-websites-apps-content-management-systems-and-more/799) maintained by Daniel from Tumult.
 
 <sup>source: https://forums.tumult.com/t/exporting-faq-guides-for-exporting-to-websites-apps-content-management-systems-and-more/799</sub>
