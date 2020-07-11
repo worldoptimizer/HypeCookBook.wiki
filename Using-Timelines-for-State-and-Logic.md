@@ -1,14 +1,14 @@
 ![TimelineTrain](Using-Timelines-for-State-and-Logic.assets/TimelineTrain.jpg)
 
-First of let us address the elephant in the room. There is a portion of people that really dislike programming or at least the look of code. I even would say that Hype has many users that are using the tool to avoid dealing with code and would like to do everything visually. Hype is built on a runtime and abstracts away much of the need to learn code or offers the [[Action Stack]] to use the parts of the runtime through stackable form inputs. Eventually learning code is the best way of using logic in Hype and JavaScript is actually pretty beginner-friendly. That said, there are times only simple logic is needed and before going full on JavaScript the animation engine in Hype actually offers ways to mange these use cases …
+First of let us address the elephant in the room. There is a portion of people that really dislike programming or at least the look of code. I even would say that Hype has many users that are using the tool to avoid dealing with code and would like to do everything visually. Hype is built on a runtime and abstracts away much of the need to learn code or offers the [[Action Stack]] to use the parts of the runtime through stackable form inputs. Eventually, learning code is the best way of using logic in Hype and JavaScript is actually pretty beginner-friendly. That said, there are times only simple logic is needed and before going full on JavaScript the animation engine in Hype actually offers ways to mange these use cases …
 
 
 
-## Using the timelines for function state, progress and process management. 
+## Using timelines for function state, progress and process management. 
 
-<img src="Using-Timelines-for-State-and-Logic.assets/TimelineKeyframeExample1.png" align="right" width="400">The timeline itself contains already an essential state component: the play head or time progression. In plain English, the time code the timeline is currently at while being played back. Combine this with [[Timeline Actions]] and additional timelines and you're able to mange a simple application state without coding. Let us think about a timline as a rail we are driving our train down using the Action Stack to trigger other action in our document once we reach them. Imagine this simple setup to start and stop a timeline when pressing a button.
+<img src="Using-Timelines-for-State-and-Logic.assets/TimelineKeyframeExample1.png" align="right" width="400">The timeline itself contains already an essential state component: the play head or time progression. In plain English, the time code the timeline is currently at while being played back. Combine this with [[Timeline Actions]] and additional timelines and you're able to mange a simple application state without coding. Let us think about a timeline as a rail we are driving our train down using the Action Stack to trigger other action in our document once we reach them. Imagine this simple setup to start and stop a timeline when pressing a button.
 
-1. Create in an *timeline* called `toggle play`
+1. Create in a *timeline* called `toggle play`
 
 2. The first [[Timeline Action]] *key frame* on `toggle play` stops the `Main timeline` and stops itself 
 3. The second [[Timeline Action]] *key frame* on `toggle play` continues the `Main timeline` and also allows it to restart and pauses `toggle play`
