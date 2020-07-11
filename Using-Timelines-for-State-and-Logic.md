@@ -48,7 +48,7 @@ First let us address the elephant in the room. Hype still lacks named anchors on
 
 You can obviously use jumps and play direction on timelines to accomplish some neat effects and state choices. The easiest ones are switches. After creating a switch (maybe a dot on a pill shaped background) you would create a "Switch Timeline" for it and animate the switch from the on to the off position (dot moving from left to right). 
 
-![Timeline-State-001](Using-Timelines-for-State-and-Logic.assets/Timeline-State-001.jpg)
+![Timeline-State-001](Using-Timelines-for-State-and-Logic.assets/Timeline-State-001.png)
 
 Then let us follow the above timeline setup:
 
@@ -76,7 +76,7 @@ function pauseIfPlayingForward(hypeDocument, element, event) {
 
 So, going back to the switch example from the previous paragraph the jump can be avoided using this little snippet on as timeline action calling the above JavaScript. As this code would only stop playing if the timeline is playing forward any subsequent timeline action that continues the timeline backwards would play through until the beginning without being paused. This illustrates how code can benefit timeline driven state management and for example makes the creation of switches even easier.
 
-![Timeline-State-002](Using-Timelines-for-State-and-Logic.assets/Timeline-State-002.jpg)
+![Timeline-State-002](Using-Timelines-for-State-and-Logic.assets/Timeline-State-002.png)
 
 Steps happening when using the above JavaScript snippet:
 
