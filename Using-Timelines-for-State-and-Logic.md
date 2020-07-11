@@ -4,19 +4,19 @@ First of let us address the elephant in the room. There is a portion of people t
 
 ## Preface
 
-Before reading this article one should understand the use of timelines as a value change over time. The computatinal aspect additionally allows to allow the user to only define key frames instead of every single value over time. The intermediate values are then calculated. This said, for state, progress and process managment one usually only needs hard so called hold key frames or uses a hard binary choice rather then approaches of fuzzy logic.
+Before reading this article one should understand the use of timelines as a value change over time. The computational aspect additionally allows to allow the user to only define key frames instead of every single value over time. The intermediate values are then calculated. This said, for state, progress and process management one usually only needs hard so-called hold key frames or uses a hard binary choice rather than approaches of fuzzy logic.
 
-The other important precursor and Hype specific distinction is the difference between relative and absolute timelines. The latter is usually understud by all user right away. Leaving us with realtive timelines and as timelines virtually similiar to absolute timelines with the diffrence of the first key frame being an input value of the current value of an element instead of an user defined value. For more on the topic read about [[the difference between relative and ansolute timelines]].
+The other important precursor and Hype specific distinction is the difference between relative and absolute timelines. The latter is usually understud by all user right away. Leaving us with relative timelines and as timelines virtually similar to absolute timelines with the difference of the first key frame being an input value of the current value of an element instead of a user-defined value. For more on the topic read about [[the difference between relative and absolute timelines]].
 
 ## Using timelines to change inner HTML
 
 Apart from the obvious examples of transform and appearance values changing the most effective demonstration of state change is modifying the inner HTML property using Hype. Consider this simple and quick example of an counter:
 
 * Place a rectangle on stage and edit its content to contain the number "1"
-* Hit record and move the playhead to the next full second and edit the number to display next higher number ("2", "3", "4"…). Repeat the step a couple of times until you reach the ten seconds
+* Hit record and move the play head to the next full second and edit the number to display next higher number ("2", "3", "4"…). Repeat the step a couple of times until you reach the ten seconds
 * Preview your Hype document and you just created a count down
-* If you place this value change in its own timeline it can be triggered when ever needed and it will be independend of the main timeline
-* The countdown could trigger a scene change as its final action and hence becomes a state/progress display (time) and process managment utility (end of game etc.)
+* If you place this value change in a new timeline it can be triggered whenever needed and it will be independent of the main timeline
+* The countdown could trigger a scene change as its final action and hence becomes a state/progress display (time) and process management utility (end of game etc.)
 
 ## Using timelines for function state, progress and process management. 
 
@@ -36,7 +36,7 @@ This simple setup will do the following:
 
 This leads to a state change of the `Main timeline` alternating from **pauses** to **continues** and loops through these two states every time you click the button.
 
-The option *can restart timeline* is also essential on the button triggering Continue Timeline and the Timeline Action continuing the `Main timeline` for this logic to work endlessly, as the default behavior in Hype when using Continue Timeline stops at the end of an timeline and doesn't restart it.
+The option *can restart timeline* is also essential on the button triggering Continue Timeline and the Timeline Action continuing the `Main timeline` for this logic to work endlessly, as the default behavior in Hype when using Continue Timeline stops at the end of a timeline and doesn't restart it.
 
 I hope this illustrates how easy it is to create a simple state using the time progression in an additional timeline to drive and mange a state.
 
@@ -44,23 +44,23 @@ I hope this illustrates how easy it is to create a simple state using the time p
 
 ## Using conditional logic with go to time in timeline
 
-First let us adress the elephant in the room. Hype still lacks named anchors on the timelines and even though often requested by users Tumult has refrained from implementing them until now. 
+First let us address the elephant in the room. Hype still lacks named anchors on the timelines and even though often requested by users Tumult has refrained from implementing them until now. 
 
 ![Timeline-State-001](Using-Timelines-for-State-and-Logic.assets/Timeline-State-001.jpg)
 
-You can obviously use jumps and play direction on timelines to accomplish some neat effects and state choices. The easiest one is are switches. After creating a switch (maybe a dott on background) you would create a "Switch Timeline" for it and animate the switch from the on to the off position (dott moving from left to right). Then let us follow the above timeline setup:
+You can obviously use jumps and play direction on timelines to accomplish some neat effects and state choices. The easiest one is are switches. After creating a switch (maybe a dot on a pill shaped background) you would create a "Switch Timeline" for it and animate the switch from the on to the off position (dot moving from left to right). Then let us follow the above timeline setup:
 
 1. Every click on the switch element continues the timeline "Switch Timeline". 
-2. The playback is then paused when it has reached it's off position at something like 00:04,02 shortly AFTER the fourth second on the timeline using [[Pause Timeline|Timeline Actions]] 
-3. The next click on the switch element continues the timeline "Switch Timeline" and then reaches the final [[Timeline Action|Timeline Actions]] that triggers a [[Go to Time in Timeline]] jumping back  00:04,00 and then [[Continue Timeline|Timeline Actions]] playing the "Switch Timeline" in reverse until it automaticly stops again on the first frame.
+2. The playback is then paused when it has reached its off position at something like 00:04,02 shortly AFTER the fourth second on the timeline using [[Pause Timeline|Timeline Actions]] 
+3. The next click on the switch element continues the timeline "Switch Timeline" and then reaches the final [[Timeline Action|Timeline Actions]] that triggers a [[Go to Time in Timeline]] jumping back  00:04,00 and then [[Continue Timeline|Timeline Actions]] playing the "Switch Timeline" backwards until it automatically stops again on the first frame.
 
-You just created a switch that will play to nearly its end and when clicked again continues to the final timeline action to then jump over the previos pause and continue again to the beginning to the animation while playing in reverse. Hence, you now have a switch without using any code what so ever.
+You just created a switch that will play to nearly its end and when clicked again continues to the final timeline action to then jump over the previos pause and continue again to the beginning to the animation while playing backwards. Hence, you now have a switch without using any code what so ever.
 
 
 
 ## Using more advanced logic with JavaScript
 
-If you add some JavaScript or a minimal extension like Hype Command Pipeline you can even achieve advanced logic. That said, JavaScript gives you alot of possiblities of state management without even emplying any timelines but it can be used in very simple ways to enhance timeline actions to become intelligent. One example to illustrate usage would be a timeline action that only pauses a timeline if triggered while running forward:
+If you add some JavaScript or a minimal extension like Hype Command Pipeline you can even achieve advanced logic. That said, JavaScript gives you many possibilities of state management without even using any timelines but using the Hype API it can immensely enhance timeline actions with conditional logic. One example to illustrate this usage would be a timeline action that only pauses a timeline if triggered on a timeline running forward:
 
 ```javascript
 // element - DOMHTMLElement that triggered this function being called
@@ -72,18 +72,18 @@ function pauseIfPlayingForward(hypeDocument, element, event) {
 }
 ```
 
-So, going back to the switch example from the previous paragraph the jump can be avoided using this little snippet on as timeline action calling the above JavaScript. As this code would only stop playing if the timeline is playing forward any subsequent timeline action that continues the timeline in revese would play through until the beginning without being pause. This illustrates how code can benefit timeline driven state managment and for example makes the creation of switches even easier.
+So, going back to the switch example from the previous paragraph the jump can be avoided using this little snippet on as timeline action calling the above JavaScript. As this code would only stop playing if the timeline is playing forward any subsequent timeline action that continues the timeline backwards would play through until the beginning without being paused. This illustrates how code can benefit timeline driven state management and for example makes the creation of switches even easier.
 
 ![Timeline-State-002](Using-Timelines-for-State-and-Logic.assets/Timeline-State-002.jpg)
 
 Steps happening when using the above JavaScript snippet:
 
 1. On every click on the switch the "Switch Timeline" is continued. At second 00:04,00 the timeline is paused through the above [[Timeline Action|Timeline Actions]] calling the JavaScript function `pauseIfPlayingForward`
-2. If the user clicks on the switch again the "Switch Timeline" continues as setup in (1) an encounters the second timline action playing the timeline in reverse. This time it wont stop because the timline is only stopped when playing forward
+2. If the user clicks on the switch again the "Switch Timeline" continues as setup in (1) an encounters the second timeline action playing the timeline backwards. This time it won't stop because the timeline is only stopped when playing forward
 
 ## Using JavaScript for state in the innerHTML property
 
-If you use the pen tool to edit the content you can insert JavaScript and direct HTML snippets into the timeline property innerHTML. This has been used to some advantag in the forum but has some downsides. First it is executed in the window level and hence doesn't "know" about the Hype document it is currently executing. Secondly, any value interpolation (ease, tween) will be set on every frame even though it seams like a sudden change in the timeline. So, beaware that animation fires the code multiple times and that fact can lead to some confusion (or benefit depending on your insight into it). I have used this technic in experimentation but mostly refrain from using it in production in favor of more established patterns like Mutation Observer or Animation Frames.
+If you use the pen tool to edit the content you can insert JavaScript and direct HTML snippets into the timeline property innerHTML. This has been used to some advantage in the forum but has some downsides. First it is executed in the window level and hence doesn't "know" about the Hype document it is currently executing. Secondly, any value interpolation (ease, tween) will be set on every frame even though it seems like a sudden change in the timeline. So, beware that animation fires the code multiple times and that fact can lead to some confusion (or benefit depending on your insight into it). I have used this approach in experimentation but mostly refrain from using it in production favoring more established patterns like Mutation Observer or Animation Frames.
 
 ## Switching to JavaScript
 
