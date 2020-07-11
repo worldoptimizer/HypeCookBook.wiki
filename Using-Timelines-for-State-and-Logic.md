@@ -56,16 +56,6 @@ You can obviously use jumps and play direction on timelines to accomplish some n
 
 You just created a switch that will play to nearly its end and when clicked again continues to the final timeline action to then jump over the previos pause and continue again to the beginning to the animation while playing in reverse. Hence, you now have a switch without using any code what so ever.
 
-
-
-```sequence
-
-Alice->Bob: Hello Bob, how are you?
-Note right of Bob: Bob thinks
-Bob-->Alice: I am good thanks!
-
-```
-
 ## Using more advanced logic with trigger custom behavior
 
 If you add some JavaScript or a minimal extension like Hype Command Pipeline you can even achieve advanced logic. That said, JavaScript gives you alot of possiblities of state management without even emplying any timelines but it can be used in very simple ways to enhance timeline actions to become intelligent. One example to illustrate usage would be a timeline action that only pauses a timeline if triggered while running forward:
