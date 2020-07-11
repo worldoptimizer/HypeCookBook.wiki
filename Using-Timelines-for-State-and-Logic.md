@@ -42,7 +42,7 @@ I hope this illustrates how easy it is to create a simple state using the time p
 
 
 
-## Using conditional logic with go to time in timeline
+## Using conditional logic with Go to Time in Timeline
 
 First let us address the elephant in the room. Hype still lacks named anchors on the timelines and even though often requested by users Tumult has refrained from implementing them until now. 
 
