@@ -20,5 +20,5 @@
 ## Unsupported Features ##
 * [[Terminal Commands]]
 * [[Undocumented Terminal Commands]]
-* [[Hype IDE Inspector]]
+* [[Hype IDE WebKit Developer Extras]]
 
