@@ -5,10 +5,10 @@ Developer Extras for Hype IDE WebKit instances
 
 If enabled the developer extras for each WebKit instance used in Hype will open automatically. This includes scenes, layouts and the WebKit instance used when creating movie or GIF exports.
 
-**Enable**
+**Enable**  
 `defaults write com.tumult.Hype4 WebKitDeveloperExtras -bool YES`
 
-**Disable**
+**Disable**  
 `defaults write com.tumult.Hype4 WebKitDeveloperExtras -bool NO`
 
 <sup>source: https://forums.tumult.com/t/the-future-of-plugins-and-extensions-with-hype/16613/9</sup>
