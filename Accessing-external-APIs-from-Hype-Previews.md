@@ -18,4 +18,4 @@ Safari allows you to Disable Cross-Origin Restrictions. Just enable the develope
 
 If you don't see the Developer menu yet is because in Safari it is disabled by default. It can be quickly turned on through the Safari application settings to reveal the additional developer-centric features of the web browser.
 
-Don't forget to enable it again after disabling it for local testing. I usually leave it on as I mainly use Chrome and Safari only serves as a sidekick for testing.
+Don't forget to enable it again after disabling it for local testing.
