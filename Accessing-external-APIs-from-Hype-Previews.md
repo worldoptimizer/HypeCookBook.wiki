@@ -16,6 +16,6 @@ This cross-origin sharing standard are mostly enabled for cross-site HTTP reques
 
 Safari allows you to Disable Cross-Origin Restrictions. Just enable the developer menu from Preferences >> Advanced, and select "Disable Cross-Origin Restrictions" from the developer menu.
 
-If you don't see the developer menu in your menu that is because the Developer menu in Safari for Mac OS and Mac OS X is disabled by default. It can be quickly turned on through the Safari application settings to reveal the additional developer-centric features of the web browser.
+If you don't see the Developer menu yet is because in Safari it is disabled by default. It can be quickly turned on through the Safari application settings to reveal the additional developer-centric features of the web browser.
 
-Don't forget to enable it again after using it. I usually develop in Chrome and use Safari as a sidekick.
+Don't forget to enable it again after disabling it for local testing. I usually leave it on as I mainly use Chrome and Safari only serves as a sidekick for testing.
