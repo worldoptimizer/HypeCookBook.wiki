@@ -1,0 +1,19 @@
+When connecting from Hype to an external Application programming interfaces (APIs) your options for local testing are limited by the CORS security imposed on you by the browser. This security measures makes much sense in the open web to prevent cross site scripting but get in the way if you want to have quick turnarounds in testing you Hype file using the regular preview.
+
+Web pages you visit make frequent requests to load assets. If these requests for assets go unchecked, the security of your browser may be at risk as your browser might blindly download malicious code. As a result, many modern browsers follow security policies to mitigate such risks. 
+
+CORS introduces a standard mechanism that can be used by all browsers for implementing cross-domain requests. The specification defines a set of headers that allow the browser and server to communicate about which requests are allowed or disallowed by following a set of policies.
+
+The same-origin policy for example is very restrictive. Under this policy, a Hype document hosted on your local preview server can only interact with other documents that are hosted there.
+
+CORS failures result in errors, but for security reasons, specifics about the error are not available to JavaScript. All the code knows is that an error occurred. The only way to determine what specifically went wrong is to look at the browser's console for details. 
+
+This cross-origin sharing standard are mostly enabled for cross-site HTTP requests like **XMLHttpRequest** or **Fetch APIs**. These are the technologies used to access most available APIs.
+
+## Disable Cross-Origin Restrictions in Safari
+
+Safari allows you to Disable Cross-Origin Restrictions. Just enable the developer menu from Preferences >> Advanced, and select "Disable Cross-Origin Restrictions" from the developer menu.
+
+If you don't see the developer menu in your menu that is because the Developer menu in Safari for Mac OS and Mac OS X is disabled by default. It can be quickly turned on through the Safari application settings to reveal the additional developer-centric features of the web browser.
+
+Don't forget to enable it again after using it. I usually develop in Chrome and use Safari as a sidekick.
