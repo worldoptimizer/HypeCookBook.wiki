@@ -1,4 +1,4 @@
-When connecting from Hype to an external Application programming interfaces (APIs) your options for local testing are limited by the CORS security imposed on you by the browser. This security measures makes much sense in the open web to prevent cross site scripting but get in the way if you want to have quick turnarounds in testing you Hype file using the regular preview.
+When connecting from Hype to external Application programming interfaces (APIs) your options for local testing are limited by the CORS security imposed on you by the browser. This security measures makes much sense in the open web to prevent cross site scripting but get in the way if you want to have quick turnarounds in testing you Hype file using the regular preview.
 
 ## What is CORS and why does it apply to Hype previews?
 
