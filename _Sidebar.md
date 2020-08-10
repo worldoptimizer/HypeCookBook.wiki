@@ -16,6 +16,7 @@
 * [[Extend the functionality of Hype with Python|Export Scripts]]
 * [[Using external editors|External Editors]]
 * [[Embedding Hype documents into third-party services]]
+* [[Accessing external APIs from Hype Previews]]
 
 ## Unsupported Features ##
 * [[Terminal Commands]]
