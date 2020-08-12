@@ -14,12 +14,14 @@ This cross-origin sharing standard are mostly enabled for cross-site HTTP reques
 
 ## Disable Cross-Origin Restrictions in Safari
 
+![Safari-Developer-Tools](Accessing-external-APIs-from-Hype-Previews.assets/Safari-Developer-Tools.png)
+
 Safari allows you to Disable Cross-Origin Restrictions. Just enable the developer menu from Preferences >> Advanced, and select "Disable Cross-Origin Restrictions" from the developer menu.
 
 If you don't see the Developer menu yet is because in Safari it is disabled by default. It can be quickly turned on through the Safari application settings to reveal the additional developer-centric features of the web browser.
 
 Don't forget to enable it again after disabling it for local testing.
 
---- 
+---
 
 > This article is only ment for development. If you deploy your final Hype file to the same server or the API restrictions don't apply to your final publishing destination you don't have to worry about CORS once you deploy. On the other hand if you keep running into CORS problems after deploying your Hype project and you can't enable access throught the API your trying to consume you can often use the **CORS proxy** workaround, but this is another topic entirly and you can find many solutions on the web searching for these keywords.
