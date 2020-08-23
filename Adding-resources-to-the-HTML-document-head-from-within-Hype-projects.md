@@ -6,13 +6,11 @@ Ever wanted to only copy and paste your Hype container with the JavaScript refer
 
 The head of an HTML document is the part that is not displayed in the web browser when the page is loaded. It contains information such as the page title, links to external CSS files, links to custom favicons and other metadata (like keywords). It furthermore can contain direct CSS and JavaScript declarations but this article is about managing linked content your Hype document relies on.
 
-Including external resources will causes Hype to add the resources to the HTML document head, causing the JavaScript libraries to be available in the global namespace and the custom CSS styling to be applied.
-
-In case of Hype external resources have to be accessible and loaded before the Hype document loads. The head section has a special characteristic: normally, the browser will not show anything until all the external resources are fully loaded.
+Including external resources will causes Hype to add the resources to the HTML document head, causing the JavaScript libraries to be available in the global namespace and the custom CSS styling to be applied. Hype links JavaScript and CSS files you add to your Hype project resources panel as external resources to the HTML head to have them accessible and loaded before the Hype document loads. This works as the head section has a special characteristic that the browser will not show anything until all the external resources are fully loaded (render blocking).
 
 ### Helper function addToHead 
 
-External styles, scripts and other resources provide load events and if a script loads successfully, the `onload` event triggers. We can use this fact to add external resources from within our Hype document to the document head and track their loading status. Then once we have loaded all resources we then can progress to display our animation.
+This helper takes the approach to remove the resources from the head by unchecking the "include in document \<head\>" and adding them into a JavaScript function that is triggered on scene load. Then this approach waits for the external resources to be loaded and initialized and triggers a callback (like forwarding to the next scene). This works because external styles, scripts and other resources provide load events and if a script loads successfully, the `onload` event triggers. We can use this fact to add external resources from within our Hype document to the document head and track their loading status. Then once we have loaded all resources we then can progress to display our Hype animation. This has the added benefit of removing render blocking resources and speeding up the initial page load. Specially interesting for pages that contain other information apart from our Hype animation. The function is pretty simple and straightforward:
 
 ```javascript
 function addToHead (urls, callback){
