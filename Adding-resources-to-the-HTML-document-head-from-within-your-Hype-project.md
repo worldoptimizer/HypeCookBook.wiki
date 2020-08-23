@@ -1,10 +1,14 @@
+### Why would you need this?
+Ever wanted to only copy and paste your Hype container with the JavaScript reference but couldn't do so because you had stuff in your document head that your file depended on? This approach works great for cases where you don't have access privileges to the page head like in Content Management Systems or some page builders or need your initial embed to be self-contained.
+
+
 ### What is HTML document head?
 
 The head of an HTML document is the part that is not displayed in the web browser when the page is loaded. It contains information such as the page title, links to external CSS files, links to custom favicons and other metadata (like keywords). It furthermore can contain direct CSS and JavaScript declarations but this article is about managing linked content your Hype document relies on.
 
 Including external resources will causes Hype to add the resources to the HTML document head, causing the JavaScript libraries to be available in the global namespace and the custom CSS styling to be applied.
 
-In case of Hype external resources have to be accessible and loaded before the Hype document loads. The head section has a special characteristic: normally, the browser will not show anything until all the external resources are fully loaded. This is 
+In case of Hype external resources have to be accessible and loaded before the Hype document loads. The head section has a special characteristic: normally, the browser will not show anything until all the external resources are fully loaded.
 
 ### Helper function addToHead 
 
@@ -46,8 +50,6 @@ addToHead([
 	hypeDocument.showNextScene();
 });
 ```
-
-This approach works great for cases where you don't have access privileges to the page head like in Content Management Systems or some page builders or need your initial embed to be self-contained.
 
 ### Special case: Including Hype extensions with this approach
 If you are using [[Hype Events]] in the external documents (specifically the `HypeDocumentLoad`) you might need to re-trigger that event for them to work properly. Here is a simple approach to do just that using the hypeDocument.notifyEvent approach discussed in [[Hype Events]]
