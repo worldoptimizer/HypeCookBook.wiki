@@ -17,6 +17,7 @@
 * [[Using external editors|External Editors]]
 * [[Embedding Hype documents into third-party services]]
 * [[Accessing external APIs from Hype Previews]]
+* [[Adding resources to the HTML document head from within Hype projects]]
 
 ## Unsupported Features ##
 * [[Terminal Commands]]
