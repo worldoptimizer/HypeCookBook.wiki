@@ -116,7 +116,7 @@ The regular [[Hype API]] doesn't offer a way to trigger events. But the followin
 ```javascript
 /**
 * hypeDocument.notifyEvent
-* @param {object} containing at least type as name of event
+* @param {object} event This object must at least contain a type property
 * @param {HTMLDivElement} element
 */
 hypeDocument.notifyEvent = function(event, element) {
