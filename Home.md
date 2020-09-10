@@ -61,4 +61,5 @@ If you would like to make further suggestion please send  your links to contribu
 **Footnotes:**
 
 <sup>1. to learn more about wikis please visit the [GitHub documentation](https://help.github.com/en/github/building-a-strong-community/about-wikis)</sup>
+
 <sup> 2. Note: the red links in the sidebar or in topics are pages yet to be created. Feel free to add them!</sup>
