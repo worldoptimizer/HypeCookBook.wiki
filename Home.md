@@ -23,9 +23,7 @@ This project is currently maintained by Max Ziebell and anybody willing to contr
 ### Document, Layout and Scenes
 
 * [Adding proportional height to responsive scene](https://forums.tumult.com/t/creating-a-flexible-tumult-hype-document-within-a-div-with-no-set-height/13224/20)
-
 * [Endless scrolling using the wheel across scenes](https://forums.tumult.com/t/how-to-move-objects-with-scrolling/6968/27?u=maxzieb)
-
 * [Order Hype elements and symbols in a autmatic resizing stack](https://forums.tumult.com/t/hype-auto-layout-inspired-by-figma/17329?u=maxzieb)
 
 
@@ -41,30 +39,26 @@ This project is currently maintained by Max Ziebell and anybody willing to contr
 * [Targeting Scenes, Layouts and Symbols by name using CSS](https://forums.tumult.com/t/hype-missing-selectors/16999?u=maxzieb)
 
 
-
 ### Canvas and Drawing
 
 * [Creating dynamic live  image snapshots of your Hype projects](https://forums.tumult.com/t/taking-dynamic-screenshots-of-hype-projects/19264?u=maxzieb)
 * [Following drawn lines with your Hype element (for example a hand drawing lines)](https://forums.tumult.com/t/pencil-animation-or-line-animation/19229/7?u=maxzieb)
-
 * [Converting a line into cavas pixel bases calligraphy](https://forums.tumult.com/t/hype-calligraphy-experiments/18925?u=maxzieb)
 * [Using SVG based filter effects for Hype elements and groups](https://forums.tumult.com/t/hype-filter-effects-enabler-based-on-svg-filter/14434?u=maxzieb) 
-
 
 
 ### Physics
 
 * [Physics mini templates to use in your project](https://forums.tumult.com/t/physics-mini-templates-for-tumult-hype-4/11508?u=maxzieb)
-
 * [Official Tumult cannon ball example using physics](https://blog.tumult.com/2015/06/01/comprehensive-physics-tutorial-for-hype-professional/)
 
 
+---
 
-
+If you would like to make further suggestion please send  your links to contribute@hypecookbook.de and check the page [[Edit the wiki]].
 
 ---
 **Footnotes:**
 
 <sup>1. to learn more about wikis please visit the [GitHub documentation](https://help.github.com/en/github/building-a-strong-community/about-wikis)</sup>
-
 <sup> 2. Note: the red links in the sidebar or in topics are pages yet to be created. Feel free to add them!</sup>
