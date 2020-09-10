@@ -1,4 +1,4 @@
-In most cases a `querySelector` is better than using `getElementById`. By nature Hype has multiple scenes and specially symbols and this mostly doesn't work for keeping ID's unique. Hype offers some workarounds that resulted in the function `hypeDocument.getElementbyId` abstracting the regular `document.getElementById` (using a lookup and scene scope) but I generally would advise to use `querySelector`. Read the following introduction:
+In most cases a `querySelector` is better than using `getElementById`. By nature Hype has multiple scenes and specially symbols and this mostly doesn't work for keeping ID's unique. Hype offers some workarounds that resulted in the function `hypeDocument.getElementbyId` abstracting the regular `document.getElementById` (using a lookup and scene scope). Therefor,  I generally would advise using `querySelector` and CSS classes over ID's. Read the following introduction:
 
 https://www.w3schools.com/jsref/met_document_queryselector.asp
 
@@ -52,7 +52,7 @@ searchResultElm.forEach(function(currentElm, index){
 });
 ```
 
-There is a compatibility sidenote, **NodeList.forEach** is not supported on older IE browsers. There is a [polyfill](https://developer.mozilla.org/en-US/docs/Web/API/NodeList/forEach#Polyfill), but if you don't want to use a Polyfill to support these browsers you can use a traditional loop:
+There is a compatibility side note, **NodeList.forEach** is not supported on older IE browsers. There is a [polyfill](https://developer.mozilla.org/en-US/docs/Web/API/NodeList/forEach#Polyfill), but if you don't want to use a Polyfill to support these browsers you can use a traditional loop:
 
 ```javascript
 var hypeSceneElm = document.getElementById(hypeDocument.currentSceneId());
@@ -89,7 +89,7 @@ sceneElm.querySelectorAll('.HYPE_element');
 
 ## Missing Selectors
 
-There is a extension to add some missing selectors for you in Hype. These include selectors created around scene, layout and symbol names. Using the extension allows you to target these elements much more confient.
+There is an extension to add some missing selectors for you in Hype. These include selectors created around scene, layout and symbol names. Using the extension allows you to target these elements much more confident.
 
 Read more about [Hype Missing Selectors](https://forums.tumult.com/t/hype-missing-selectors/16999?u=maxzieb) or directly visit the corresponding [Github project](https://github.com/worldoptimizer/HypeMissingSelectors)
 
