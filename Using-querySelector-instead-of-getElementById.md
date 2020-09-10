@@ -89,9 +89,9 @@ sceneElm.querySelectorAll('.HYPE_element');
 
 ## Missing Selectors
 
-There is an extension to add some missing selectors for you in Hype. These include selectors created around scene, layout and symbol names. Using the extension allows you to target these elements much more confident.
+There is an extension to automaticly add some "missing" selectors to your Hype project. These include selectors created around scene, layout and symbol names. Using the extension allows you to target these elements much more convenience.
 
-Read more about [Hype Missing Selectors](https://forums.tumult.com/t/hype-missing-selectors/16999?u=maxzieb) or directly visit the corresponding [Github project](https://github.com/worldoptimizer/HypeMissingSelectors)
+To learn more about this extension visit the forum page [Hype Missing Selectors](https://forums.tumult.com/t/hype-missing-selectors/16999?u=maxzieb) or directly visit the corresponding [Github project](https://github.com/worldoptimizer/HypeMissingSelectors).
 
 
 
