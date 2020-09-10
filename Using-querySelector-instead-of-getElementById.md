@@ -84,7 +84,15 @@ Using the `sceneElm` limits your searches with `querySelector` and `querySelecto
 ```
 sceneElm.querySelectorAll('.HYPE_element');
 ```
- 
+
+
+
+## Missing Selectors
+
+There is a extension to add some missing selectors for you in Hype. These include selectors created around scene, layout and symbol names. Using the extension allows you to target these elements much more confient.
+
+Read more about [Hype Missing Selectors](https://forums.tumult.com/t/hype-missing-selectors/16999?u=maxzieb) or directly visit the corresponding [Github project](https://github.com/worldoptimizer/HypeMissingSelectors)
+
 
 
 Further reads
