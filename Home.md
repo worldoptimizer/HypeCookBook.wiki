@@ -67,7 +67,7 @@ This project is currently maintained by Max Ziebell and anybody willing to contr
 
 ---
 
-If you would like to make  suggestion please send your links to contribute@hypecookbook.de and learn how to  [[contribute | Editing the wiki]] .
+If you would like to [[contribute | Editing the wiki]], please send your links to contribute@hypecookbook.de.
 
 ---
 **Footnotes:**
