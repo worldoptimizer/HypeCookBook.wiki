@@ -18,7 +18,7 @@ This project is currently maintained by Max Ziebell and anybody willing to contr
 * [Hypespecific Drag and Drop enabler using dataset attributes](https://forums.tumult.com/t/hypespecific-drag-and-drop-enabler/17431?u=maxzieb)
 * [Track intersections enabler using dataset attributes](https://forums.tumult.com/t/track-intersections-between-hypeelements/18485?u=maxzieb)
 * [Collision detection using the physics engine (Matter.js)](https://forums.tumult.com/t/collision-detection-using-the-physics-engine-matter-js/17197?u=maxzieb)
-* [Detecting intersections using the physics engine (Matter.js)](https://forums.tumult.com/t/faking-mouse-interaction/18401/23?u=maxzieb)
+* [Detecting intersections using the physics engine (Matter.js)](https://forums.tumult.com/t/intersection-detection-using-matter-js/19293?u=maxzieb)
 
 
 
