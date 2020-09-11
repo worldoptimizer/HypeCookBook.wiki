@@ -19,20 +19,23 @@ This project is currently maintained by Max Ziebell and anybody willing to contr
 * [Track intersections enabler using dataset attributes](https://forums.tumult.com/t/track-intersections-between-hypeelements/18485?u=maxzieb)
 * [Collision detection using the physics engine (Matter.js)](https://forums.tumult.com/t/collision-detection-using-the-physics-engine-matter-js/17197?u=maxzieb)
 * [Detecting intersections using the physics engine (Matter.js)](https://forums.tumult.com/t/intersection-detection-using-matter-js/19293?u=maxzieb)
+* [Using canvas and an image for simple hit testing](https://forums.tumult.com/t/hype-canvas-image-with-hittest/16503?u=maxzieb)
 
 
 
 ### Document, Layout and Scenes
 
-* [Adding proportional height to responsive scene](https://forums.tumult.com/t/creating-a-flexible-tumult-hype-document-within-a-div-with-no-set-height/13224/20)
+* [Adding proportional height to responsive scenes](https://forums.tumult.com/t/creating-a-flexible-tumult-hype-document-within-a-div-with-no-set-height/13224/20)
 * [Endless scrolling using the wheel across scenes](https://forums.tumult.com/t/how-to-move-objects-with-scrolling/6968/27?u=maxzieb)
 * [Order Hype elements and symbols in a autmatic resizing stack](https://forums.tumult.com/t/hype-auto-layout-inspired-by-figma/17329?u=maxzieb)
+* [Resizing Hype scenes with native animations (Hype Stage Resizer)](https://forums.tumult.com/t/hype-stage-resizer/17696?u=maxzieb)
 
 
 
 ### Dynamic Data and Communication
 
 * [Using external data in your documents (with live preview)](https://forums.tumult.com/t/hype-data-magic/19031/2?u=maxzieb)
+* [Expanding Hype element height based on overflow](https://forums.tumult.com/t/expanding-textfield-to-flexible-height/6716/7?u=maxzieb)
 
 
 
@@ -49,6 +52,7 @@ This project is currently maintained by Max Ziebell and anybody willing to contr
 * [Following drawn lines with your Hype element (for example a hand drawing lines)](https://forums.tumult.com/t/pencil-animation-or-line-animation/19229/7?u=maxzieb)
 * [Converting a line into cavas pixel bases calligraphy](https://forums.tumult.com/t/hype-calligraphy-experiments/18925?u=maxzieb)
 * [Using SVG based filter effects for Hype elements and groups](https://forums.tumult.com/t/hype-filter-effects-enabler-based-on-svg-filter/14434?u=maxzieb) 
+* [Reveal a SVG path with dash and gap](https://forums.tumult.com/t/reveal-a-svgpath-with-dash-and-gap/18182?u=maxzieb) 
 
 
 
