@@ -18,6 +18,7 @@
 * [[Embedding Hype documents into third-party services]]
 * [[Accessing external APIs from Hype Previews]]
 * [[Manually include resources in document head]]
+* [[Manipulating scene height]]
 
 ## Unsupported Features ##
 * [[Terminal Commands]]
