@@ -46,11 +46,12 @@ Show all browsers and not only Tumult approved ones
 
 This terminal option disables the Tumult whitelist for allowed preview browsers.
 
-**Enable**  
-`defaults write com.tumult.Beta.Hype4 showOnlyApprovedPreviewBrowsers -bool YES`
+**Disable, shows all browsers**  
+`defaults write com.tumult.Hype4 showOnlyApprovedPreviewBrowsers -bool NO`
 
-**Disable**  
-`defaults write com.tumult.Beta.Hype4 showOnlyApprovedPreviewBrowsers -bool NO`
+**Enable (the default)**  
+`defaults write com.tumult.Hype4 showOnlyApprovedPreviewBrowsers -bool YES`
+
 
 <sup>https://forums.tumult.com/t/no-love-for-brave/15578/2?u=maxzieb</sup>
 
