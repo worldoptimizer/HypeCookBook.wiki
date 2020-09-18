@@ -2,7 +2,7 @@ The question often arizes how to set the height of a Hype document in a proporti
 
 ## Prerequisite
 
-If you want your document to be displayed in a responsive enviroment, you will need to enable percentage chackbock on height and width in Tumult Hype. For now Hype doesn't allow any viewport percentage settings out of the box.
+If you want your document to be displayed in a responsive enviroment, you will need to enable percentage checkbock on height and width in Tumult Hype. For now Hype doesn't allow any viewport percentage settings out of the box.
 
 ## Setting scene height in Hype
 
