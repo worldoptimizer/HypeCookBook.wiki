@@ -25,3 +25,4 @@
 * [[Undocumented Terminal Commands]]
 * [[Hype IDE WebKit Developer Extras]]
 
+* [[Hype Template Placeholder]]

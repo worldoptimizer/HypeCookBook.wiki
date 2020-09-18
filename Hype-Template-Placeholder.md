@@ -52,3 +52,9 @@
 | `${legalDisclaimer}`                   | Not sure what this is used for                               |
 | `${ifdef dashboardWidget}`… `${endif}` | Check if this is exported as dashboard widget (probably outdated at this point, backwards compatibility) |
 
+## Editing templates and helper
+
+These placeholders can be found in the Hype template called `IndexTemplate.html` in the Hype 4 Resource folder in the application package. If you edit them, please make a copy beforehand. Editing them breaks the code signature and is not supported by Tumult but it works.
+
+You can also give the little application [Hype Template Genie](https://gum.co/dZiApB) a try to streamline setting the template. To follow the discussion around this application and approach visit the [forum thread](https://forums.tumult.com/t/hype-template-genie/19320?u=maxzieb).
+

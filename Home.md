@@ -10,6 +10,7 @@ This project is currently maintained by Max Ziebell and anybody willing to contr
 ### Animation
 
 * [Creating a motionblur with element copies](https://forums.tumult.com/t/animation-presets-in-hype/17630/6)
+* [Use and sync Anime.js with your Hype projects](https://forums.tumult.com/t/amazing-animation-engine-animate-js/14934/3?u=maxzieb)
 
 
 
