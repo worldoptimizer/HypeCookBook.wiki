@@ -27,23 +27,23 @@
 
 ## General Conditionals
 
-| Condition                        | Content                                                      |
-| -------------------------------- | :----------------------------------------------------------- |
-| `${ifdef VARIABLE}`… `${endif}`  | Check if `VARIABLE` is defined is set. Could be any of the variables above to see if they are defined. |
-| `${ifndef VARIABLE}`… `${endif}` | Check if `VARIABLE` is defined is **not** set. Could be any of the variables above to see if they are defined. |
+| Condition                       | Content                                                      |
+| ------------------------------- | :----------------------------------------------------------- |
+| `${ifdef VARIABLE}...${endif}`  | Check if `VARIABLE` is defined is set. Could be any of the variables above to see if they are defined. |
+| `${ifndef VARIABLE}...${endif}` | Check if `VARIABLE` is defined is **not** set. Could be any of the variables above to see if they are defined. |
 
 ## Conditionals
 
-| Condition                                   | Content                                                     |
-| ------------------------------------------- | :---------------------------------------------------------- |
-| `${ifdef bgcolor}`… `${endif}`              | Check if a background color is defined                      |
-| `${ifdef includeHypePhysics}`… `${endif}`   | Check if physics is used                                    |
-| `${ifdef inlineHypeJS}`… `${endif}`         | Check if the runtime should be linked                       |
-| `${ifdef includeHypeWaypoints}`… `${endif}` | Check if waypoints is used                                  |
-| `${ifdef posterImageFileName}` … `${endif}` | Check if a poster image is defined                          |
-| `${ifdef inlineDocumentLoader}`… `${endif}` | Check if advanced exports inlines the the generated scripts |
-| `${ifdef divForSEO}`… `${endif}`            | Check if exports is set to include SEO content              |
-| `${ifdef legalDisclaimer}`… `${endif}`      | Check if a legal disclaimer is defined                      |
+| Condition                                  | Content                                                     |
+| ------------------------------------------ | :---------------------------------------------------------- |
+| `${ifdef bgcolor}...${endif}`              | Check if a background color is defined                      |
+| `${ifdef includeHypePhysics}...${endif}`   | Check if physics is used                                    |
+| `${ifdef inlineHypeJS}...${endif}`         | Check if the runtime should be linked                       |
+| `${ifdef includeHypeWaypoints}...${endif}` | Check if waypoints is used                                  |
+| `${ifdef posterImageFileName}...${endif}`  | Check if a poster image is defined                          |
+| `${ifdef inlineDocumentLoader}...${endif}` | Check if advanced exports inlines the the generated scripts |
+| `${ifdef divForSEO}...${endif}`            | Check if exports is set to include SEO content              |
+| `${ifdef legalDisclaimer}...${endif}`      | Check if a legal disclaimer is defined                      |
 
 ## Unknown or outdated
 
