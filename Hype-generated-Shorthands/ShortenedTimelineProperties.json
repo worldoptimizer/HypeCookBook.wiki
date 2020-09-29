@@ -1,0 +1,12 @@
+{
+    "symbolOid": "c",
+    "framesPerSecond": "f",
+    "persistentSymbolOid": "s",
+    "animations": "a",
+    "duration": "d",
+    "encodedDuration": "z",
+    "identifier": "i",
+    "loop": "q",
+    "name": "n",
+    "symbolActions": "b"
+}

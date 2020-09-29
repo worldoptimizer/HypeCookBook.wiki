@@ -406,7 +406,25 @@ The following shorthand properties are used in the `*_hype_generated_script.js` 
 
 If you need the lookup as an all-in-one JSON file then here you go:
 
+**All combined**
+
  [ShorthandProperties.json](Hype-generated-Shorthands/ShorthandProperties.json) 
 
- [ShorthandProperties.min.json](Hype-generated-Shorthands/ShorthandProperties.min.json) (minified)
+**As single files**
+
+ [ShortenedActionHandlerProperties.json](Hype-generated-Shorthands/ShortenedActionHandlerProperties.json) 
+
+ [ShortenedAnimationProperties.json](Hype-generated-Shorthands/ShortenedAnimationProperties.json) 
+
+ [ShortenedAttributeIdentifier.json](Hype-generated-Shorthands/ShortenedAttributeIdentifier.json) 
+
+ [ShortenedHypeTemplateNames.json](Hype-generated-Shorthands/ShortenedHypeTemplateNames.json) 
+
+ [ShortenedResourceProperties.json](Hype-generated-Shorthands/ShortenedResourceProperties.json) 
+
+ [ShortenedSceneProperties.json](Hype-generated-Shorthands/ShortenedSceneProperties.json) 
+
+ [ShortenedTimelineProperties.json](Hype-generated-Shorthands/ShortenedTimelineProperties.json) 
+
+ [ShortenedTimingFunctions.json](Hype-generated-Shorthands/ShortenedTimingFunctions.json) 
 
