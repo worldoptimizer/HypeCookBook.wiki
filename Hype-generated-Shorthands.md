@@ -1,6 +1,6 @@
 # Shorthand Properties
 
-The following shorthand properties are used in the *_hype_generated.js files and these lookups allow you to decode them. This comes in handy if you want to manipulate Hype files using a custom document loader. There is an extension called [Hype DocumentLoader](https://github.com/worldoptimizer/HypeDocumentLoader) that allows you to fiddle with Hype documents before they render. You can do many things to them and even generate scene, symbols and other things on the fly. The only thing that gets in the way is the shorthand notation and this is where these lookups come into play.
+The following shorthand properties are used in the `*_hype_generated_script.js` files and these lookups allow you to decode them. This comes in handy if you want to manipulate Hype files using a custom document loader. There is an extension called [Hype DocumentLoader](https://github.com/worldoptimizer/HypeDocumentLoader) that allows you to fiddle with Hype documents before they render. You can do many things to them and even generate scene, symbols and other things on the fly. The only thing that gets in the way is the shorthand notation and this is where these lookups come into play.
 
 ## Animation Properties
 
