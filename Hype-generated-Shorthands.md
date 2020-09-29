@@ -404,7 +404,7 @@ The following shorthand properties are used in the *_hype_generated.js files and
 
 ## Lookups as JSON files
 
-If you need the lookup as an all-in-one JSON file the here you go:
+If you need the lookup as an all-in-one JSON file then here you go:
 
  [ShorthandProperties.json](Hype-generated-Shorthands/ShorthandProperties.json) 
 
