@@ -9,6 +9,7 @@
 
 ## Tips and Tricks ##
 
+* [[Accessibility in Hype]]
 * [[Quick iterations as the secret to progress]]
 * [[Using querySelector|Using querySelector instead of getElementById]]
 * [[Including external files and Hype Extensions]]
