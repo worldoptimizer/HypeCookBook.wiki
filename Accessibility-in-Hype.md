@@ -30,13 +30,15 @@ Tumult Hype offers a row of settings to help you support the basics out of the b
 
  For more information about how to create accessible content with Hype with specific guidance, please see: https://forums.tumult.com/t/accessibility-tips-tricks-a-508-accessibility-checklist-for-your-tumult-hype-project/5844
 
----
-
-<sup>* Source: https://forums.tumult.com/t/accessible-documents-in-tumult-hype/9021</sup>
-
 ## Further sources
 
 * https://www.w3.org/Translations/WCAG20-de/
 * https://medium.com/salesforce-ux/7-things-every-designer-needs-to-know-about-accessibility-64f105f0881b
 * https://medium.com/@matuzo/writing-javascript-with-accessibility-in-mind-a1f6a5f467b9
 * https://a11yresources.webflow.io/
+
+---
+
+**Footnotes:**
+
+<sup>* Source: https://forums.tumult.com/t/accessible-documents-in-tumult-hype/9021</sup>
