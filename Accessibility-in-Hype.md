@@ -6,7 +6,7 @@ Accessibility is essential for developers and organizations that want to create 
 
 Tumult Hype offers a row of settings to help you support the basics out of the box. These settings can be found in the identity inspector. These quick hints are specially needed for interactive elements in your Hype document
 
-![CleanShot 2020-10-02 at 09.34.06@2x](Accessibility-in-Hype.assets/CleanShot 2020-10-02 at 09.34.06@2x.png)
+![Identity-Inspector-Quick-Hints](Accessibility-in-Hype.assets/Identity-Inspector-Quick-Hints.png)
 
 1. Set an alternate text for the releavant elements
 2. Assign the appropiate role to elements 
