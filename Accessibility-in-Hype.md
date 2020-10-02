@@ -15,6 +15,8 @@ Tumult Hype offers a row of settings to help you support the basics out of the b
 
 ## Accessible Documents in Tumult Hype
 
+The follwing was written by Daniel Morgan from Tumult:
+
 > Tumult Hype is a tool that empowers you to create a variety of content for the web. Because what you can create in Hype is limitless, you are responsible for constraining what you create to your audiences, their needs, and their abilities. This means that it is up to you to make design decisions like:
 >
 > - Minimum text sizes
@@ -32,13 +34,14 @@ Tumult Hype offers a row of settings to help you support the basics out of the b
 
 ## Further sources
 
-* https://www.w3.org/Translations/WCAG20-de/
-* https://medium.com/salesforce-ux/7-things-every-designer-needs-to-know-about-accessibility-64f105f0881b
-* https://medium.com/@matuzo/writing-javascript-with-accessibility-in-mind-a1f6a5f467b9
-* https://a11yresources.webflow.io/
+* [Web Content Accessibility Guidelines (WCAG) 2.0](https://www.w3.org/Translations/WCAG20-de/)
+* [7 Things Every Designer Needs to Know about Accessibility](https://medium.com/salesforce-ux/7-things-every-designer-needs-to-know-about-accessibility-64f105f0881b)
+* [Writing JavaScript with accessibility in mind](https://medium.com/@matuzo/writing-javascript-with-accessibility-in-mind-a1f6a5f467b9)
+* [The Accessibility Resources List](https://a11yresources.webflow.io/)
 
 ---
 
 **Footnotes:**
 
 <sup>* Source: https://forums.tumult.com/t/accessible-documents-in-tumult-hype/9021</sup>
+
