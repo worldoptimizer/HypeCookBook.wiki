@@ -15,7 +15,7 @@ Tumult Hype offers a row of settings to help you support the basics out of the b
 
 ## Accessible Documents in Tumult Hype
 
-The follwing was written by Daniel Morgan from Tumult:
+The follwing was written by Daniel from Team Tumult:
 
 > Tumult Hype is a tool that empowers you to create a variety of content for the web. Because what you can create in Hype is limitless, you are responsible for constraining what you create to your audiences, their needs, and their abilities. This means that it is up to you to make design decisions like:
 >
