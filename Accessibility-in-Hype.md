@@ -2,7 +2,16 @@ Supporting accessibility means that Hype documents are designed in a way so that
 
 Accessibility is essential for developers and organizations that want to create high-quality websites and web tools, and not exclude people from using their products and services.
 
-Tumult Hype offers a row of settings to help you support the basics out of the box. 
+## Basic accessibility settings in the identity tab
+
+Tumult Hype offers a row of settings to help you support the basics out of the box. These settings can be found in the identity inspector. These quick hints are specially needed for interactive elements in your Hype document
+
+![CleanShot 2020-10-02 at 09.34.06@2x](Accessibility-in-Hype.assets/CleanShot 2020-10-02 at 09.34.06@2x.png)
+
+1. Set an alternate text for the releavant elements
+2. Assign the appropiate role to elements 
+3. Define the tab-index to work in a sensible way
+4. Add additional accessibility tags using the "Additional HTML Attributes" (new since Hype 4)
 
 ## Accessible Documents in Tumult Hype
 
