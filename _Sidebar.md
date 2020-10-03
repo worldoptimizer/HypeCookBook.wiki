@@ -12,6 +12,7 @@
 * [[Accessibility in Hype]]
 * [[Quick iterations as the secret to progress]]
 * [[Using querySelector|Using querySelector instead of getElementById]]
+* [[Using classList  and contains to test an elements class name] |Using classList  and contains to test an elements class name]]
 * [[Including external files and Hype Extensions]]
 * [[Fetching hypeDocument from within a rectangle|getHypeDocument]]
 * [[Extend the functionality of Hype with Python|Export Scripts]]
