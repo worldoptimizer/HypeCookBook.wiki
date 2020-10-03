@@ -25,13 +25,15 @@ Hype elements already have a class name given to them by the app.<br>
 This is not shown in hypes UI.
 
 But you can see this element has been assigned the class name HYPE_element if you inspect the element.<br>
-You can also see the class name _foo_ we gave the element in the class name field in the _**identity inspector**_. 
 
 ![](https://user-images.githubusercontent.com/6317734/94987637-b3b5cc00-055f-11eb-93ba-bb63aae9deb1.jpg)
 
+You can also see the class name _foo_ we gave the element in the class name field in the _**identity inspector**_. <br>
+
+
 ### The Class List
 
-Class names are held in a list of all the elements class names.
+An Elements Class names are held in a list.
 
 In code you access the class list with
 
@@ -39,7 +41,7 @@ In code you access the class list with
  <pre>element.classList </pre>
  
 
-The [ClassList](https://developer.mozilla.org/en-US/docs/Web/API/Element/classList)  will return a  [DOMTokenList](https://developer.mozilla.org/en-US/docs/Web/API/DOMTokenList) collection of the class attributes with the class names as well as other things.
+The [classList](https://developer.mozilla.org/en-US/docs/Web/API/Element/classList)  will return a  [DOMTokenList](https://developer.mozilla.org/en-US/docs/Web/API/DOMTokenList) collection of the class attributes with the class names as well as other things.
 
 
 ![](https://user-images.githubusercontent.com/6317734/94987716-4bb3b580-0560-11eb-9efb-d1ba0e1fca62.jpg)
@@ -76,9 +78,11 @@ If you give the element more than one class via the  identity inspector, the ind
 
   _foo_  will be index **1**, _foo2_ will be index  **2**  <br>
 
+The code 
+
  <pre>var theClass = element.classList[2] </pre>
 
-would return _foo2_
+Returns  _foo2_
 
 
 _Note the index actually starts at 0 but the 0 position is always taken by the hype assigned class mentioned above_
