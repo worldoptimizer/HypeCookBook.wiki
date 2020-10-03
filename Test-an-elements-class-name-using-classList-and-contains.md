@@ -25,7 +25,7 @@ Hype elements already have a class name given to them by the app.<br>
 This is not shown in hypes UI.
 
 But you can see this element has been assigned the class name HYPE_element if you inspect the element.<br>
-You can also see the class name _foo _we gave the element in the class name field in the _**identity inspector**_. 
+You can also see the class name _foo_ we gave the element in the class name field in the _**identity inspector**_. 
 
 ![](https://user-images.githubusercontent.com/6317734/94987637-b3b5cc00-055f-11eb-93ba-bb63aae9deb1.jpg)
 
