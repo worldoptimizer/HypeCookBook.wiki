@@ -76,7 +76,7 @@ var theClass = element.classList[1]
 
 If you give the element more than one class via the  identity inspector, the index number for each will match the order in the ui.<br>
 
-Here we use to class names, separated by a space. 
+Here we use two class names, separated by a space. 
 
 ![](https://user-images.githubusercontent.com/6317734/94987784-edd39d80-0560-11eb-8eea-f20f06926623.jpg)
 
