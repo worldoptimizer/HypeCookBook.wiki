@@ -2,10 +2,10 @@ There will be times when instead of using an elements ID, you will wish or need 
 
 This could be  due to the inherent limitations of IDs,  in particular when using them with layouts or symbols.<br>
 
-It may be because you need a way to groups a set of elements and:<br>
+It may be because you need a way to group a set of elements and:<br>
 * influence them with css 
 * access to iterate on that group of elements using code 
-* testing if an element is of a particular class before you proceed.
+* or testing if an element is of a particular class before you proceed.
 
 An element can have more than one class name assigned to it. Where in contrast that same element can only have one ID.<br><br>
 An Element can have the same class name as any other element.<br><br>
@@ -56,25 +56,27 @@ For our use in accessing the class names in the collection we treat this as we w
 The class names get an index number in the collection.<br>
 The index is the position number in the collection.<br>
 
-When you add a class name to an hype element that elements class name will gain an index number. <br>
-The index number will go up.<br>
+When you add a class name to an hype element, that element’s class name will be assigned an index number. <br>
+The index number count will go up.<br>
 
 The position of the class name will always remain in the same order.<br>
 So the index should always be the same, unless a change is made to the class list like a class name is removed or a new class name is inserted between two existing class names.<br>
 
 ### Using the <span style='color:darkblue'>index</span> 
 
-You can use the the index number ( position in the class list )<br>
+You can use the the index number ( position in the class list ) to target a class name<br>
 
-If you give the element a class name in the identity inspector then its index number will be 1.<br>
+For instance, if you give an element a class name in the identity inspector then its index number will be 1.<br>
 
-So you can get the class name at position 1 with code like this<br>
+You can then target that class name at position 1 with code like this<br>
 
 ```javascript
 var theClass = element.classList[1] 
 ```
 
-If you give the element more than one class via the  identity inspector, the index number for each will match the order in the ui.
+If you give the element more than one class via the  identity inspector, the index number for each will match the order in the ui.<br>
+
+Here we use to class names, separated by a space. 
 
 ![](https://user-images.githubusercontent.com/6317734/94987784-edd39d80-0560-11eb-8eea-f20f06926623.jpg)
 
@@ -105,4 +107,4 @@ You can directly test if the class list contains a class name.
 ```
 
 
-The **contain** command will only find whole words from the expression. It will not find **foo** in the class name _foo2_.
+The **contains** command will only find whole words from the expression. It will not find **foo** in the class name _foo2_.
