@@ -15,7 +15,7 @@
 * [[Test an elements class name using classList and contains  |Test an elements class name using classList and contains ]]
 * [[Including external files and Hype Extensions]]
 * [[Fetching hypeDocument from within a rectangle|getHypeDocument]]
-* [[Extend the functionality of Hype with Python with Export Scripts|Export Scripts]]
+* [[Extend the functionality of Hype using Export Scripts|Export Scripts]]
 * [[Using external editors|External Editors]]
 * [[Embedding Hype documents into third-party services]]
 * [[Accessing external APIs from Hype Previews]]
