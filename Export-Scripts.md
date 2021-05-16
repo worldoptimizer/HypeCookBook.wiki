@@ -16,6 +16,12 @@ And the sample exports script containing most of the options
 ## Debugging export scripts
 While writing an export script you might run into error in your syntax. To get feedback on what is going on you can use the following command to get the related log output.
 
+### Enabling the debugging mode
+
+First you need to make sure you have enabled the debugging mode. If you haven't enabled it you won't see much information in the logs or `stdout`. The command to enable export script debugging can be found here: https://github.com/worldoptimizer/HypeCookBook/wiki/Terminal-commands#seeing-arguments-and-capturing-output-from-export-scripts
+
+
+
 ### Using the terminal to read the log
 
 `log stream --style syslog --predicate '(processImagePath contains[c] "hype") && (category != "security_exception")'`
