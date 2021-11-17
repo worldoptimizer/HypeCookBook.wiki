@@ -99,5 +99,9 @@ Further reads
 --
 This article gives a great overview on CSS selectors and as `querySelector` and `querySelectorAll` use them you can make the most of them once you understand the full scope of possibilities:
 
+**Interesting selectors**\
 https://code.tutsplus.com/tutorials/the-30-css-selectors-you-must-memorize--net-16048
+
+**Overview of selectors**\
+https://www.w3schools.com/cssref/css_selectors.asp
 

@@ -82,6 +82,21 @@ Since the introduction of posters the HTML outputted has the smallest scene size
 <sup>https://forums.tumult.com/t/mobile-settings/18910/3?u=maxzieb</sup>
 
 
+Change the sort order when rendering the Hype runtime DOM
+---
+
+The Hype runtime DOM order is based on a top-left element location. This is to better help accessibility/assistive devices which use DOM ordering to read out the ordering of elements. We intentionally made this change in Hype v3.6. As older versions of Hype did DOM elements by z-index; this behavior is still part of the app through a hidden terminal command.
+
+**Enable export by z-order**  
+`defaults write com.tumult.Hype4 elementInsertionOrderSortMethod "compareByZOrdering:"`
+
+**Revert to default**  
+`defaults delete com.tumult.Hype4 elementInsertionOrderSortMethod`
+
+<sup>https://forums.tumult.com/t/hype-emits-elements-in-dom-div-order-that-does-not-match-tool-view/20520/2?u=maxzieb</sup>
+
+
+
 # Other settings
 
 GIF-Rendering engine
