@@ -76,7 +76,7 @@ Return options
 
 HypeTriggerCustomBehavior
 --
-Fires when a Hype Scene is unloaded (when transitioning to another scene)
+Fires when a custom behavior is triggered and contains the behavior name triggered
 * `element` is `null`
 * `event.type` is a string containing `HypeTriggerCustomBehavior`
 * `event.customBehaviorName` is a string containing the name of the custom behavior
