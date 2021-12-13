@@ -62,6 +62,7 @@ This project is currently maintained by Max Ziebell and anybody willing to contr
 
 * [Physics mini templates to use in your project](https://forums.tumult.com/t/physics-mini-templates-for-tumult-hype-4/11508?u=maxzieb)
 * [Official Tumult cannon ball example using physics](https://blog.tumult.com/2015/06/01/comprehensive-physics-tutorial-for-hype-professional/)
+* [Hype matter Helper](https://forums.tumult.com/t/hype-matter-helper-little-functions-and-helper-for-physics/21413?u=maxzieb) is an extension that uses some glue code to offer easy intersection detection, collision management and targeting
 
 
 
