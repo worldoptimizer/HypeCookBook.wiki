@@ -88,10 +88,3 @@ This example illustrates how JavaScript can be used to create reusable [[Timelin
 ## Using the innerHTML property with JavaScript
 
 If you use the pen tool to edit the content you can insert JavaScript and direct HTML snippets into the timeline property innerHTML. This has been used to some advantage in the forum but has some downsides. First it is executed in the window level and hence doesn't "know" about the Hype document it is currently executing. Secondly, any value interpolation (ease, tween) will be set on every frame even though it seems like a sudden change in the timeline. So, beware that animation fires the code multiple times and that fact can lead to some confusion (or benefit depending on your insight into it). I have used this approach in experimentation but mostly refrain from using it in production favoring more established patterns like Mutation Observer or Animation Frames.
-
-## Switching to JavaScript
-
-Draft
-
-* simple example in JavaScript
-* Using hypeDocument.customData for State in JavaScript 
