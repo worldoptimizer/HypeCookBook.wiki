@@ -1,5 +1,5 @@
 # Use at own risk.
-*Features found in the Hype.app but the mostly have UI in the app anyway.*
+*Features found in the Hype.app but the mostly have UI in the app anyway or Tumult recommends not to use them manually if you are not really familiar with the implications some settings have.*
 
 
 Show titlebar build information
@@ -52,4 +52,16 @@ Show browser compatibility warnings before export
 
 **Disable**  
 `defaults write com.tumult.Hype4 showBrowserCompatibilityWarningsBeforeExport -bool NO`
+
+
+Change the default Python 2 interpreter 
+---
+
+This setting allows you to change the path to the default Python interpreter. Specially interesting after Apple is removing the default Python installation after macOS 12.3 and if you depend on Python-based export scripts you will need to install it yourself. That said, Tumult recommends using their Python installer going forward and not tinker with the setting below. You can find the installer here: https://tumult.com/hype/export-scripts/python-enabler/
+
+**Enable export by z-order**  
+`defaults write com.tumult.Beta.Hype4 exportScriptPythonPath "/usr/local/bin/python"`
+
+<sup>https://forums.tumult.com/t/tumult-hype-4-1-8-beta-738-or-why-i-picked-jxa/21717/6?u=maxzieb</sup>
+
 
