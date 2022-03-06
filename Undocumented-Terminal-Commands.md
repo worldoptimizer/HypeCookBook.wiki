@@ -59,7 +59,7 @@ Change the default Python 2 interpreter
 
 This setting allows you to change the path to the default Python interpreter. Specially interesting after Apple is removing the default Python installation after macOS 12.3 and if you depend on Python-based export scripts you will need to install it yourself. That said, Tumult recommends using their Python installer going forward and not tinker with the setting below. You can find the installer here: https://tumult.com/hype/export-scripts/python-enabler/
 
-**Enable export by z-order**  
+**Change the default Python 2 interpreter path**  
 `defaults write com.tumult.Beta.Hype4 exportScriptPythonPath "/usr/local/bin/python"`
 
 <sup>https://forums.tumult.com/t/tumult-hype-4-1-8-beta-738-or-why-i-picked-jxa/21717/6?u=maxzieb</sup>
