@@ -5,7 +5,8 @@ This book is written as a wiki<sup>1</sup> and is maintained on GitHub. Its goal
 
 This project is currently maintained by Max Ziebell and anybody willing to contribute to the wiki pages. Please check the sidebar or use the search function to find a topic of interest<sup>2</sup>. 
 
-
+### Font managment
+* [Centralized Font Management: An Efficient Approach to Embedding Fonts](https://forums.tumult.com/t/centralized-font-management-an-efficient-approach-to-embedding-fonts/23043)
 
 ### Animation
 
