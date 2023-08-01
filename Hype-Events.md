@@ -97,7 +97,7 @@ Return options
 * Don't return anything to leave as is (in case your only observing)
 
 ```javascript
-function HypeDocumentLoad(hypeDocument, element, event) {
+function HypeTimelineComplete(hypeDocument, element, event) {
 	//your code goes here
 }
 
