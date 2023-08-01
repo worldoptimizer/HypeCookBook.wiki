@@ -152,7 +152,7 @@ Return options
 * No options available
 
 ```javascript
-function HypeDocumentLoad(hypeDocument, element, event) {
+function HypeSymbolUnload(hypeDocument, element, event) {
 	//your code goes here
 }
 
