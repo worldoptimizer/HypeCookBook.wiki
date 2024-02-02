@@ -21,6 +21,7 @@
 * [[Accessing external APIs from Hype Previews]]
 * [[Manually include resources in document head]]
 * [[Manipulating scene height]]
+* [[Extension template]]
 
 ## Unsupported Features ##
 * [[Terminal Commands]]
