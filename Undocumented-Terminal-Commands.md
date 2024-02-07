@@ -60,8 +60,6 @@ Show browser compatibility warnings before export
 Use WebKit Graphics Acceleration for Scene Editor
 ---
 
-To enhance the performance of the scene editor by enabling WebKit graphics acceleration, use the following command in Terminal:
-
 **Enable**  
 `defaults write com.tumult.Hype4 useWebKitGraphicsAccelerationForSceneEditor -bool YES`
 
