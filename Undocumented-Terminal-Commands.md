@@ -54,6 +54,27 @@ Show browser compatibility warnings before export
 `defaults write com.tumult.Hype4 showBrowserCompatibilityWarningsBeforeExport -bool NO`
 
 
+
+
+
+Use WebKit Graphics Acceleration for Scene Editor
+---
+
+To enhance the performance of the scene editor by enabling WebKit graphics acceleration, use the following command in Terminal:
+
+**Enable**  
+`defaults write com.tumult.Hype4 useWebKitGraphicsAccelerationForSceneEditor -bool YES`
+
+This will turn on hardware acceleration, making the scene editor potentially smoother and more responsive, particularly for complex animations or large projects.
+
+**Disable**  
+`defaults write com.tumult.Hype4 useWebKitGraphicsAccelerationForSceneEditor -bool NO`
+
+Disabling this option may be beneficial if you encounter any graphical glitches or issues that could be related to hardware acceleration. It may also improve compatibility with certain graphics cards or drivers.
+
+
+
+
 Change the default Python 2 interpreter 
 ---
 
