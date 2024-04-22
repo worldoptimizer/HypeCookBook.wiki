@@ -29,7 +29,7 @@ This command reinstates the default behavior where new resources are automatical
 
 Use this command if you prefer to turn off the automatic preloading of new resources. This can be particularly useful in projects with a large number of resources or when operating under constrained system conditions.
 
-<sup>source: [Hype Forum](https://forums.tumult.com/t/hype-4-1-17-update-bug-fixes/23832/3?u=maxzieb)</sup>
+<sup>source: https://forums.tumult.com/t/hype-4-1-17-update-bug-fixes/23832/3</sup>
 
 Use color picker pop over
 ---
