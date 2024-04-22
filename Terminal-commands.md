@@ -14,6 +14,23 @@ You can change the default option when new images are inserted to the document b
 
 <sup>source: https://forums.tumult.com/t/png-files-fail-to-show-in-preview-safari/15708/5</sup>
 
+Newly added resources preloading control
+---
+
+In the latest update, there's a new setting that allows you to control whether new images and other resources are preloaded when added to your document. By default, the application preloads all new resources, which helps ensure they are immediately available for use. However, if you need to manage system resources more tightly or prefer to load resources only when necessary, you can now disable this feature.
+
+**Enable Preloading**  
+`defaults write com.tumult.Hype4 newResourcesAreSetToPreload -bool YES`
+
+This command reinstates the default behavior where new resources are automatically preloaded.
+
+**Disable Preloading**  
+`defaults write com.tumult.Hype4 newResourcesAreSetToPreload -bool NO`
+
+Use this command if you prefer to turn off the automatic preloading of new resources. This can be particularly useful in projects with a large number of resources or when operating under constrained system conditions.
+
+<sup>source: [Hype Forum](https://forums.tumult.com/t/hype-4-1-17-update-bug-fixes/23832/3?u=maxzieb)</sup>
+
 Use color picker pop over
 ---
 
